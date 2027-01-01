@@ -1,0 +1,83 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-15",
+  "title": "Dober dan (3/3) – Zahlen, Alter & Preise",
+  "level": "A1",
+  "description": "Zahlen bis zur Million, Alter, Preise, Adresse und E-Mail angeben.",
+  "vocabulary": [
+    { "id": "v-st-0-3", "sl": "nič, ena, dve, tri", "de": "null, eins, zwei, drei" },
+    { "id": "v-st-4-6", "sl": "štiri, pet, šest", "de": "vier, fünf, sechs" },
+    { "id": "v-st-7-10", "sl": "sedem, osem, devet, deset", "de": "sieben, acht, neun, zehn" },
+    { "id": "v-st-11-13", "sl": "enajst, dvanajst, trinajst", "de": "elf, zwölf, dreizehn" },
+    { "id": "v-st-20", "sl": "dvajset, enaindvajset, dvaindvajset", "de": "zwanzig, einundzwanzig, zweiundzwanzig", "note": "Wie im Deutschen: erst die Einer, dann die Zehner." },
+    { "id": "v-st-30-50", "sl": "trideset, štirideset, petdeset", "de": "dreißig, vierzig, fünfzig" },
+    { "id": "v-st-60-90", "sl": "šestdeset, sedemdeset, osemdeset, devetdeset", "de": "sechzig, siebzig, achtzig, neunzig" },
+    { "id": "v-st-100", "sl": "sto, tisoč, milijon", "de": "hundert, tausend, eine Million" },
+    { "id": "v-koliko-star", "sl": "Koliko si star? – Koliko ste stari?", "de": "Wie alt bist du? – Wie alt sind Sie?", "note": "Zu einer Frau in der du-Form: Koliko si stara?" },
+    { "id": "v-starost", "sl": "starost, država", "de": "Alter, Land" },
+    { "id": "v-mi-das", "sl": "A mi daš naslov, prosim?", "de": "Gibst du mir bitte die Adresse?" },
+    { "id": "v-telefonska", "sl": "telefonska številka, e-mail", "de": "Telefonnummer, E-Mail" },
+    { "id": "v-afna", "sl": "afna, pika, minus, črtica spodaj", "de": "@, Punkt, Bindestrich, Unterstrich" },
+    { "id": "v-koliko-stane", "sl": "Koliko stane …?", "de": "Wie viel kostet …?" },
+    { "id": "v-poceni", "sl": "poceni, predrago", "de": "billig, zu teuer" }
+  ],
+  "exercises": [
+    { "id": "ch-ste-stari", "type": "choice", "text": "Koliko {{0}} stari, gospod Vidmar?", "answer": "ste", "distractor": "si", "translation": "Wie alt sind Sie, Herr Vidmar?" },
+    { "id": "ch-stara", "type": "choice", "text": "Ema je {{0}} dvajset let.", "answer": "stara", "distractor": "star", "translation": "Ema ist zwanzig Jahre alt." },
+    { "id": "ch-das", "type": "choice", "text": "Tom, a mi {{0}} svoj naslov?", "answer": "daš", "distractor": "dam", "translation": "Tom, gibst du mir deine Adresse?" },
+    { "id": "ch-poceni", "type": "choice", "text": "Kava stane dva evra. To je {{0}}.", "answer": "poceni", "distractor": "predrago", "translation": "Der Kaffee kostet zwei Euro. Das ist billig." },
+    { "id": "ch-st-34", "type": "choice", "text": "Moja številka je {{0}}.", "answer": "štiriintrideset", "distractor": "triinštirideset", "translation": "Meine Nummer ist vierunddreißig." },
+
+    { "id": "f-st-0-3", "type": "flashcard", "vocabId": "v-st-0-3" },
+    { "id": "f-st-4-6", "type": "flashcard", "vocabId": "v-st-4-6" },
+    { "id": "f-st-7-10", "type": "flashcard", "vocabId": "v-st-7-10" },
+    { "id": "f-st-11-13", "type": "flashcard", "vocabId": "v-st-11-13" },
+    { "id": "f-st-20", "type": "flashcard", "vocabId": "v-st-20" },
+    { "id": "f-st-30-50", "type": "flashcard", "vocabId": "v-st-30-50" },
+    { "id": "f-st-60-90", "type": "flashcard", "vocabId": "v-st-60-90" },
+    { "id": "f-st-100", "type": "flashcard", "vocabId": "v-st-100" },
+    { "id": "f-koliko-star", "type": "flashcard", "vocabId": "v-koliko-star" },
+    { "id": "f-starost", "type": "flashcard", "vocabId": "v-starost" },
+    { "id": "f-mi-das", "type": "flashcard", "vocabId": "v-mi-das" },
+    { "id": "f-telefonska", "type": "flashcard", "vocabId": "v-telefonska" },
+    { "id": "f-afna", "type": "flashcard", "vocabId": "v-afna" },
+    { "id": "f-koliko-stane", "type": "flashcard", "vocabId": "v-koliko-stane" },
+    { "id": "f-poceni", "type": "flashcard", "vocabId": "v-poceni" },
+
+    {
+      "id": "d-prijava",
+      "type": "dialog",
+      "title": "Anmeldung zum Sprachkurs",
+      "speakers": ["Tajnica", "Gospod Berger"],
+      "lines": [
+        { "speaker": "Tajnica", "sl": "Dober dan. Kako se {{0}}, prosim?", "answer": "pišete", "distractor": "pišeš", "de": "Guten Tag. Wie ist Ihr Nachname, bitte?" },
+        { "speaker": "Gospod Berger", "sl": "Berger. Martin Berger.", "de": "Berger. Martin Berger." },
+        { "speaker": "Tajnica", "sl": "Od kod ste, gospod Berger?", "de": "Woher kommen Sie, Herr Berger?" },
+        { "speaker": "Gospod Berger", "sl": "Iz {{0}}, iz Hamburga.", "answer": "Nemčije", "distractor": "Nemčija", "de": "Aus Deutschland, aus Hamburg." },
+        { "speaker": "Tajnica", "sl": "Koliko ste {{0}}?", "answer": "stari", "distractor": "star", "de": "Wie alt sind Sie?" },
+        { "speaker": "Gospod Berger", "sl": "Dvainštirideset let.", "de": "Zweiundvierzig Jahre." },
+        { "speaker": "Tajnica", "sl": "In kaj ste po poklicu?", "de": "Und was sind Sie von Beruf?" },
+        { "speaker": "Gospod Berger", "sl": "Sem {{0}}. Delam v Ljubljani.", "answer": "zdravnik", "distractor": "zdravnica", "de": "Ich bin Arzt. Ich arbeite in Ljubljana." },
+        { "speaker": "Tajnica", "sl": "In vaš naslov, prosim?", "de": "Und Ihre Adresse, bitte?" },
+        { "speaker": "Gospod Berger", "sl": "Slovenska cesta {{0}}.", "answer": "petindvajset", "distractor": "dvainpetdeset", "de": "Slovenska cesta 25." },
+        { "speaker": "Tajnica", "sl": "Hvala. Nasvidenje!", "de": "Danke. Auf Wiedersehen!" }
+      ]
+    },
+    {
+      "id": "d-sendvic",
+      "type": "dialog",
+      "title": "Was kostet das?",
+      "speakers": ["Jure", "Prodajalka"],
+      "lines": [
+        { "speaker": "Jure", "sl": "Dober dan. {{0}} stane solata?", "answer": "Koliko", "distractor": "Kako", "de": "Guten Tag. Wie viel kostet der Salat?" },
+        { "speaker": "Prodajalka", "sl": "Šest evrov.", "de": "Sechs Euro." },
+        { "speaker": "Jure", "sl": "In sendvič?", "de": "Und das Sandwich?" },
+        { "speaker": "Prodajalka", "sl": "Sendvič stane {{0}} evre.", "answer": "tri", "distractor": "štiri", "de": "Das Sandwich kostet drei Euro." },
+        { "speaker": "Jure", "sl": "To je {{0}}! En sendvič, prosim.", "answer": "poceni", "distractor": "predrago", "de": "Das ist billig! Ein Sandwich, bitte." },
+        { "speaker": "Prodajalka", "sl": "Izvolite. A ste študent?", "de": "Bitte schön. Sind Sie Student?" },
+        { "speaker": "Jure", "sl": "Ja. In vi? {{0}} iz Ljubljane?", "answer": "Ste", "distractor": "Si", "de": "Ja. Und Sie? Sind Sie aus Ljubljana?" },
+        { "speaker": "Prodajalka", "sl": "Ne, {{0}}. Sem iz Celja.", "answer": "nisem", "distractor": "ni", "de": "Nein. Ich bin aus Celje." }
+      ]
+    }
+  ]
+}

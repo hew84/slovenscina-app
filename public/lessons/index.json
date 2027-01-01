@@ -1,5 +1,30 @@
 [
   {
+    "id": "slovenscina-ekspres-1",
+    "title": "Slovenščina ekspres 1 (Eigene Übungen)",
+    "description": "Eigene Übungen zu den Kapiteln des Buchs. Kein offizielles Begleitmaterial zum Lehrbuch.",
+    "lessons": [
+      {
+        "id": "lesson-13",
+        "title": "Dober dan (1/3) – Begrüßen & Kennenlernen",
+        "level": "A1",
+        "description": "Grüßen, fragen, wie es geht, Name und Herkunft, Buchstabieren – mit „biti“ und „ti“/„vi“."
+      },
+      {
+        "id": "lesson-14",
+        "title": "Dober dan (2/3) – Berufe & Sprachen",
+        "level": "A1",
+        "description": "Beruf und Sprachen, über andere sprechen – mit „govoriti“ und der Verneinung von „biti“."
+      },
+      {
+        "id": "lesson-15",
+        "title": "Dober dan (3/3) – Zahlen, Alter & Preise",
+        "level": "A1",
+        "description": "Zahlen bis zur Million, Alter, Preise, Adresse und E-Mail angeben."
+      }
+    ]
+  },
+  {
     "id": "slovenska-beseda-1a",
     "title": "Slovenska beseda v živo 1a (Eigene Übungen)",
     "description": "Eigene Übungen zu den Kapiteln 1 bis 9. Kein offizielles Begleitmaterial zum Lehrbuch.",

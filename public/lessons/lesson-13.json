@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-13",
+  "title": "Dober dan (1/3) – Begrüßen & Kennenlernen",
+  "level": "A1",
+  "description": "Grüßen, fragen, wie es geht, Name und Herkunft, Buchstabieren – mit „biti“ und „ti“/„vi“.",
+  "vocabulary": [
+    { "id": "v-jutro-dan", "sl": "Dobro jutro. – Dober dan.", "de": "Guten Morgen. – Guten Tag." },
+    { "id": "v-vecer-noc", "sl": "Dober večer. – Lahko noč.", "de": "Guten Abend. – Gute Nacht." },
+    { "id": "v-zivjo-adijo", "sl": "Živjo. – Adijo.", "de": "Hallo. – Tschüss.", "note": "Informell, unter Freunden." },
+    { "id": "v-nasvidenje", "sl": "Nasvidenje. – Se vidimo!", "de": "Auf Wiedersehen. – Wir sehen uns!" },
+    { "id": "v-jaz-sem", "sl": "Jaz sem … – Me veseli!", "de": "Ich bin … – Freut mich!" },
+    { "id": "v-kako-si", "sl": "Kako si? – Kako ste?", "de": "Wie geht’s dir? – Wie geht es Ihnen?" },
+    { "id": "v-odlicno", "sl": "odlično, zelo dobro, dobro", "de": "ausgezeichnet, sehr gut, gut" },
+    { "id": "v-v-redu", "sl": "v redu, tako tako, slabo", "de": "in Ordnung, so lala, schlecht" },
+    { "id": "v-ime-vprasanje", "sl": "Kako ti je ime? – Kako vam je ime?", "de": "Wie heißt du? – Wie heißen Sie?" },
+    { "id": "v-pises", "sl": "Kako se pišeš? – Kako se pišete?", "de": "Wie ist dein Nachname? – Wie ist Ihr Nachname?" },
+    { "id": "v-ime-priimek", "sl": "ime, priimek", "de": "Vorname, Nachname" },
+    { "id": "v-od-kod", "sl": "Od kod si? – Od kod ste?", "de": "Woher kommst du? – Woher kommen Sie?" },
+    { "id": "v-kako-se-rece", "sl": "Kako se reče …? – Kaj pomeni …?", "de": "Wie sagt man …? – Was bedeutet …?" },
+    { "id": "v-crke", "sl": "ipsilon, iks, dvojni v, ku", "de": "Y, X, W, Q", "note": "Diese Buchstaben gibt es im slowenischen Alphabet nicht. Man braucht sie zum Buchstabieren von Namen." },
+    { "id": "v-sumniki", "sl": "šola, čaj, garaža", "de": "Schule, Tee, Garage", "note": "Aussprache: š wie „sch“, č wie „tsch“, ž wie das „g“ in „Garage“." },
+    { "id": "v-biti-e", "sl": "jaz sem, ti si, on je", "de": "ich bin, du bist, er ist" },
+    { "id": "v-biti-m", "sl": "mi smo, vi ste, oni so", "de": "wir sind, ihr seid / Sie sind, sie sind" }
+  ],
+  "exercises": [
+    { "id": "ch-smo", "type": "choice", "text": "Mi {{0}} iz Slovenije.", "answer": "smo", "distractor": "so", "translation": "Wir sind aus Slowenien." },
+    { "id": "ch-so", "type": "choice", "text": "Tina, Rok in Jure {{0}} študenti.", "answer": "so", "distractor": "ste", "translation": "Tina, Rok und Jure sind Studenten." },
+    { "id": "ch-ste", "type": "choice", "text": "Gospa Hribar, {{0}} vi učiteljica?", "answer": "ste", "distractor": "si", "translation": "Frau Hribar, sind Sie Lehrerin?" },
+    { "id": "ch-maribora", "type": "choice", "text": "Luka je iz {{0}}.", "answer": "Maribora", "distractor": "Maribor", "translation": "Luka ist aus Maribor." },
+    { "id": "ch-spanije", "type": "choice", "text": "Sofia je iz {{0}}.", "answer": "Španije", "distractor": "Španija", "translation": "Sofia ist aus Spanien." },
+
+    { "id": "f-jutro-dan", "type": "flashcard", "vocabId": "v-jutro-dan" },
+    { "id": "f-vecer-noc", "type": "flashcard", "vocabId": "v-vecer-noc" },
+    { "id": "f-zivjo-adijo", "type": "flashcard", "vocabId": "v-zivjo-adijo" },
+    { "id": "f-nasvidenje", "type": "flashcard", "vocabId": "v-nasvidenje" },
+    { "id": "f-jaz-sem", "type": "flashcard", "vocabId": "v-jaz-sem" },
+    { "id": "f-kako-si", "type": "flashcard", "vocabId": "v-kako-si" },
+    { "id": "f-odlicno", "type": "flashcard", "vocabId": "v-odlicno" },
+    { "id": "f-v-redu", "type": "flashcard", "vocabId": "v-v-redu" },
+    { "id": "f-ime-vprasanje", "type": "flashcard", "vocabId": "v-ime-vprasanje" },
+    { "id": "f-pises", "type": "flashcard", "vocabId": "v-pises" },
+    { "id": "f-ime-priimek", "type": "flashcard", "vocabId": "v-ime-priimek" },
+    { "id": "f-od-kod", "type": "flashcard", "vocabId": "v-od-kod" },
+    { "id": "f-kako-se-rece", "type": "flashcard", "vocabId": "v-kako-se-rece" },
+    { "id": "f-crke", "type": "flashcard", "vocabId": "v-crke" },
+    { "id": "f-sumniki", "type": "flashcard", "vocabId": "v-sumniki" },
+    { "id": "f-biti-e", "type": "flashcard", "vocabId": "v-biti-e" },
+    { "id": "f-biti-m", "type": "flashcard", "vocabId": "v-biti-m" },
+
+    {
+      "id": "d-kavarna",
+      "type": "dialog",
+      "title": "Neue Bekanntschaft",
+      "speakers": ["Marko", "Tina"],
+      "lines": [
+        { "speaker": "Marko", "sl": "Živjo! Jaz sem Marko. Kako {{0}} je ime?", "answer": "ti", "distractor": "vam", "de": "Hallo! Ich bin Marko. Wie heißt du?" },
+        { "speaker": "Tina", "sl": "Tina. Me veseli! Od kod si, Marko?", "de": "Tina. Freut mich! Woher kommst du, Marko?" },
+        { "speaker": "Marko", "sl": "Iz Slovenije, iz {{0}}. In ti?", "answer": "Kranja", "distractor": "Kranj", "de": "Aus Slowenien, aus Kranj. Und du?" },
+        { "speaker": "Tina", "sl": "Iz Avstrije, ampak zdaj {{0}} v Ljubljani.", "answer": "sem", "distractor": "si", "de": "Aus Österreich, aber jetzt bin ich in Ljubljana." },
+        { "speaker": "Marko", "sl": "Super! Govoriš zelo dobro slovensko.", "de": "Super! Du sprichst sehr gut Slowenisch." },
+        { "speaker": "Tina", "sl": "Hvala! Govorim {{0}} malo italijansko.", "answer": "tudi", "distractor": "ampak", "de": "Danke! Ich spreche auch ein bisschen Italienisch." },
+        { "speaker": "Marko", "sl": "Odlično! Adijo, Tina!", "de": "Ausgezeichnet! Tschüss, Tina!" },
+        { "speaker": "Tina", "sl": "Adijo!", "de": "Tschüss!" }
+      ]
+    }
+  ]
+}
