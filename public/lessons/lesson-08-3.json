@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-08-3",
+  "title": "Danes je moj dan (3/3) – Woche, Wetter & Kleidung",
+  "level": "A1",
+  "description": "Wochentage, Pläne fürs Wochenende, Wetter, Kleidung und Stimmung.",
+  "vocabulary": [
+    { "id": "v-dnevi-1", "sl": "ponedeljek, torek, sreda", "de": "Montag, Dienstag, Mittwoch" },
+    { "id": "v-dnevi-2", "sl": "četrtek, petek", "de": "Donnerstag, Freitag" },
+    { "id": "v-dnevi-3", "sl": "sobota, nedelja", "de": "Samstag, Sonntag" },
+    { "id": "v-kdaj", "sl": "v ponedeljek, v sredo, v nedeljo", "de": "am Montag, am Mittwoch, am Sonntag", "note": "Weibliche Tage enden auf -o: v sredo, v soboto, v nedeljo." },
+    { "id": "v-pocivati", "sl": "počivati, počivam", "de": "sich ausruhen, ich ruhe mich aus" },
+    { "id": "v-sonce", "sl": "sonce, oblak", "de": "Sonne, Wolke" },
+    { "id": "v-dez", "sl": "dež, sneg", "de": "Regen, Schnee" },
+    { "id": "v-jasno", "sl": "Jasno je. – Oblačno je.", "de": "Es ist klar. – Es ist bewölkt." },
+    { "id": "v-temperatura", "sl": "Temperatura je 23 stopinj.", "de": "Es hat 23 Grad." },
+    { "id": "v-hlace", "sl": "hlače, kavbojke", "de": "Hose, Jeans" },
+    { "id": "v-obleka", "sl": "obleka, trenirka", "de": "Kleid, Trainingsanzug" },
+    { "id": "v-pulover", "sl": "pulover, srajca", "de": "Pullover, Hemd" },
+    { "id": "v-majica", "sl": "bluza, majica", "de": "Bluse, T-Shirt" },
+    { "id": "v-cevlji", "sl": "čevlji, copati", "de": "Schuhe, Hausschuhe" },
+    { "id": "v-vesel", "sl": "vesel, žalosten", "de": "fröhlich, traurig" }
+  ],
+  "exercises": [
+    { "id": "ch-sredo", "type": "choice", "text": "V {{0}} imam tečaj.", "answer": "sredo", "distractor": "sreda", "translation": "Am Mittwoch habe ich Kurs." },
+    { "id": "ch-nedeljo", "type": "choice", "text": "V {{0}} ne delam.", "answer": "nedeljo", "distractor": "nedelja", "translation": "Am Sonntag arbeite ich nicht." },
+    { "id": "ch-rumeno", "type": "choice", "text": "Danes oblečem {{0}} majico.", "answer": "rumeno", "distractor": "rumena", "translation": "Heute ziehe ich ein gelbes T-Shirt an." },
+    { "id": "ch-vesel", "type": "choice", "text": "Tomi je v petek zelo {{0}}.", "answer": "vesel", "distractor": "vesela", "translation": "Tomi ist am Freitag sehr fröhlich." },
+
+    { "id": "f-dnevi-1", "type": "flashcard", "vocabId": "v-dnevi-1" },
+    { "id": "f-dnevi-2", "type": "flashcard", "vocabId": "v-dnevi-2" },
+    { "id": "f-dnevi-3", "type": "flashcard", "vocabId": "v-dnevi-3" },
+    { "id": "f-kdaj", "type": "flashcard", "vocabId": "v-kdaj" },
+    { "id": "f-pocivati", "type": "flashcard", "vocabId": "v-pocivati" },
+    { "id": "f-sonce", "type": "flashcard", "vocabId": "v-sonce" },
+    { "id": "f-dez", "type": "flashcard", "vocabId": "v-dez" },
+    { "id": "f-jasno", "type": "flashcard", "vocabId": "v-jasno" },
+    { "id": "f-temperatura", "type": "flashcard", "vocabId": "v-temperatura" },
+    { "id": "f-hlace", "type": "flashcard", "vocabId": "v-hlace" },
+    { "id": "f-obleka", "type": "flashcard", "vocabId": "v-obleka" },
+    { "id": "f-pulover", "type": "flashcard", "vocabId": "v-pulover" },
+    { "id": "f-majica", "type": "flashcard", "vocabId": "v-majica" },
+    { "id": "f-cevlji", "type": "flashcard", "vocabId": "v-cevlji" },
+    { "id": "f-vesel", "type": "flashcard", "vocabId": "v-vesel" },
+
+    {
+      "id": "d-vikend",
+      "type": "dialog",
+      "title": "Pläne fürs Wochenende",
+      "speakers": ["Nina", "Marko"],
+      "lines": [
+        { "speaker": "Nina", "sl": "Marko, imaš v {{0}} čas?", "answer": "soboto", "distractor": "sobota", "de": "Marko, hast du am Samstag Zeit?" },
+        { "speaker": "Marko", "sl": "Dopoldne ne, igram nogomet. Popoldne pa sem {{0}}.", "answer": "prost", "distractor": "prosta", "de": "Vormittags nicht, da spiele ich Fußball. Aber nachmittags habe ich frei." },
+        { "speaker": "Nina", "sl": "Super! Greva na piknik?", "de": "Super! Gehen wir zum Picknick?" },
+        { "speaker": "Marko", "sl": "Z veseljem. Kakšno bo vreme?", "de": "Gerne. Wie wird das Wetter?" },
+        { "speaker": "Nina", "sl": "Jasno in toplo. Temperatura bo 25 {{0}}.", "answer": "stopinj", "distractor": "stopinji", "de": "Klar und warm. Es werden 25 Grad." },
+        { "speaker": "Marko", "sl": "Odlično. Kaj pa v nedeljo?", "de": "Super. Und am Sonntag?" },
+        { "speaker": "Nina", "sl": "V nedeljo ponavadi {{0}} doma.", "answer": "počivam", "distractor": "počivaš", "de": "Am Sonntag ruhe ich mich normalerweise zu Hause aus." }
+      ]
+    }
+  ]
+}

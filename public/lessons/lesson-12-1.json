@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-12-1",
+  "title": "V prostem času (1/3) – Ausgehen & Uhrzeit",
+  "level": "A1",
+  "description": "Sich verabreden, Anfang und Dauer – Uhrzeit mit „pol“, „čez“ und „do“.",
+  "vocabulary": [
+    { "id": "v-pol", "sl": "Ura je pol osmih.", "de": "Es ist halb acht.", "note": "pol osmih = 7.30 – wie im Deutschen „halb acht“." },
+    { "id": "v-cez", "sl": "Ura je deset čez osem.", "de": "Es ist zehn nach acht." },
+    { "id": "v-do", "sl": "Ura je petnajst do osmih.", "de": "Es ist Viertel vor acht." },
+    { "id": "v-ob-pol", "sl": "ob pol osmih, od osmih do devetih", "de": "um halb acht, von acht bis neun" },
+    { "id": "v-od-do", "sl": "od ponedeljka do petka", "de": "von Montag bis Freitag" },
+    { "id": "v-zacne", "sl": "Film se začne ob osmih.", "de": "Der Film beginnt um acht." },
+    { "id": "v-traja", "sl": "Film traja dve uri.", "de": "Der Film dauert zwei Stunden." },
+    { "id": "v-dobiva", "sl": "Dobiva se ob pol osmih.", "de": "Wir treffen uns um halb acht.", "note": "dobiva = wir beide (Dual)" },
+    { "id": "v-gledalisce", "sl": "gledališče, koncert", "de": "Theater, Konzert" },
+    { "id": "v-izlet", "sl": "izlet, sprehod", "de": "Ausflug, Spaziergang" },
+    { "id": "v-tekma", "sl": "tekma", "de": "Spiel, Wettkampf" },
+    { "id": "v-igrati", "sl": "igrati tenis, nogomet, košarko", "de": "Tennis, Fußball, Basketball spielen" }
+  ],
+  "exercises": [
+    { "id": "ch-pol-osmih", "type": "choice", "text": "Ura je pol {{0}}.", "answer": "osmih", "distractor": "osem", "translation": "Es ist halb acht." },
+    { "id": "ch-pol-devetih", "type": "choice", "text": "Film se začne ob pol {{0}}.", "answer": "devetih", "distractor": "devet", "translation": "Der Film beginnt um halb neun." },
+    { "id": "ch-cez", "type": "choice", "text": "Ura je deset {{0}} pet.", "answer": "čez", "distractor": "do", "translation": "Es ist zehn nach fünf." },
+    { "id": "ch-uri", "type": "choice", "text": "Koncert traja dve {{0}}.", "answer": "uri", "distractor": "ure", "translation": "Das Konzert dauert zwei Stunden." },
+
+    { "id": "f-pol", "type": "flashcard", "vocabId": "v-pol" },
+    { "id": "f-cez", "type": "flashcard", "vocabId": "v-cez" },
+    { "id": "f-do", "type": "flashcard", "vocabId": "v-do" },
+    { "id": "f-ob-pol", "type": "flashcard", "vocabId": "v-ob-pol" },
+    { "id": "f-od-do", "type": "flashcard", "vocabId": "v-od-do" },
+    { "id": "f-zacne", "type": "flashcard", "vocabId": "v-zacne" },
+    { "id": "f-traja", "type": "flashcard", "vocabId": "v-traja" },
+    { "id": "f-dobiva", "type": "flashcard", "vocabId": "v-dobiva" },
+    { "id": "f-gledalisce", "type": "flashcard", "vocabId": "v-gledalisce" },
+    { "id": "f-izlet", "type": "flashcard", "vocabId": "v-izlet" },
+    { "id": "f-tekma", "type": "flashcard", "vocabId": "v-tekma" },
+    { "id": "f-igrati", "type": "flashcard", "vocabId": "v-igrati" },
+
+    {
+      "id": "d-kino",
+      "type": "dialog",
+      "title": "Ins Kino?",
+      "speakers": ["Nik", "Ana"],
+      "lines": [
+        { "speaker": "Nik", "sl": "Ana, greš zvečer z mano v kino?", "de": "Ana, gehst du heute Abend mit mir ins Kino?" },
+        { "speaker": "Ana", "sl": "Mogoče. Kateri film?", "de": "Vielleicht. Welcher Film?" },
+        { "speaker": "Nik", "sl": "Komedija. Začne se ob {{0}}.", "answer": "devetih", "distractor": "devet", "de": "Eine Komödie. Sie beginnt um neun." },
+        { "speaker": "Ana", "sl": "Koliko časa traja?", "de": "Wie lange dauert sie?" },
+        { "speaker": "Nik", "sl": "Dve {{0}}, od devetih do enajstih.", "answer": "uri", "distractor": "ure", "de": "Zwei Stunden, von neun bis elf." },
+        { "speaker": "Ana", "sl": "Malo pozno, jutri imam izpit. Greva raje v {{0}}?", "answer": "soboto", "distractor": "sobota", "de": "Etwas spät, morgen habe ich eine Prüfung. Gehen wir lieber am Samstag?" },
+        { "speaker": "Nik", "sl": "Prav. Rezerviral bom karte.", "de": "Okay. Ich reserviere die Karten." }
+      ]
+    }
+  ]
+}

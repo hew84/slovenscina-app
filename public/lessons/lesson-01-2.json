@@ -1,0 +1,71 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-01-2",
+  "title": "Dober dan! (2/3) – Länder, Berufe & Sprachen",
+  "level": "A1",
+  "description": "Herkunft, Nationalitäten, Berufe und Sprachen – mit „biti“ und „iz“ + Genitiv.",
+  "vocabulary": [
+    { "id": "v-slovenija", "sl": "Slovenija – Slovenec, Slovenka", "de": "Slowenien – Slowene, Slowenin" },
+    { "id": "v-avstrija", "sl": "Avstrija – Avstrijec, Avstrijka", "de": "Österreich – Österreicher, Österreicherin" },
+    { "id": "v-nemcija", "sl": "Nemčija – Nemec, Nemka", "de": "Deutschland – Deutscher, Deutsche" },
+    { "id": "v-italija", "sl": "Italija – Italijan, Italijanka", "de": "Italien – Italiener, Italienerin" },
+    { "id": "v-hrvaska", "sl": "Hrvaška – Hrvat, Hrvatica", "de": "Kroatien – Kroate, Kroatin" },
+    { "id": "v-madzarska", "sl": "Madžarska – Madžar, Madžarka", "de": "Ungarn – Ungar, Ungarin" },
+    { "id": "v-francija", "sl": "Francija – Francoz, Francozinja", "de": "Frankreich – Franzose, Französin" },
+    { "id": "v-ucitelj", "sl": "učitelj, učiteljica", "de": "Lehrer, Lehrerin" },
+    { "id": "v-prodajalec", "sl": "prodajalec, prodajalka", "de": "Verkäufer, Verkäuferin" },
+    { "id": "v-prevajalec", "sl": "prevajalec, prevajalka", "de": "Übersetzer, Übersetzerin" },
+    { "id": "v-frizer", "sl": "frizer, frizerka", "de": "Friseur, Friseurin" },
+    { "id": "v-natakar", "sl": "natakar, natakarica", "de": "Kellner, Kellnerin" },
+    { "id": "v-tajnik", "sl": "tajnik, tajnica", "de": "Sekretär, Sekretärin" },
+    { "id": "v-student", "sl": "študent, študentka", "de": "Student, Studentin" },
+    { "id": "v-inzenir", "sl": "inženir", "de": "Ingenieur" },
+    { "id": "v-jezik", "sl": "jezik", "de": "Sprache" },
+    { "id": "v-katere-jezike", "sl": "Katere jezike govorite?", "de": "Welche Sprachen sprechen Sie?" }
+  ],
+  "exercises": [
+    { "id": "ch-sem-iz", "type": "choice", "text": "Jaz {{0}} iz Avstrije.", "answer": "sem", "distractor": "si", "translation": "Ich komme aus Österreich." },
+    { "id": "ch-iz-nemcije", "type": "choice", "text": "Peter je iz {{0}}.", "answer": "Nemčije", "distractor": "Nemčija", "translation": "Peter kommt aus Deutschland." },
+    { "id": "ch-ni-slovenka", "type": "choice", "text": "Ona {{0}} Slovenka, je Italijanka.", "answer": "ni", "distractor": "nisi", "translation": "Sie ist keine Slowenin, sie ist Italienerin." },
+    { "id": "ch-hrvat", "type": "choice", "text": "Marko je {{0}}.", "answer": "Hrvat", "distractor": "Hrvatica", "translation": "Marko ist Kroate." },
+    { "id": "ch-uciteljica", "type": "choice", "text": "Moja soseda je {{0}}.", "answer": "učiteljica", "distractor": "učitelj", "translation": "Meine Nachbarin ist Lehrerin." },
+    { "id": "ch-nemsko", "type": "choice", "text": "Govorim slovensko in {{0}}.", "answer": "nemško", "distractor": "nemški", "translation": "Ich spreche Slowenisch und Deutsch." },
+
+    { "id": "f-slovenija", "type": "flashcard", "vocabId": "v-slovenija" },
+    { "id": "f-avstrija", "type": "flashcard", "vocabId": "v-avstrija" },
+    { "id": "f-nemcija", "type": "flashcard", "vocabId": "v-nemcija" },
+    { "id": "f-italija", "type": "flashcard", "vocabId": "v-italija" },
+    { "id": "f-hrvaska", "type": "flashcard", "vocabId": "v-hrvaska" },
+    { "id": "f-madzarska", "type": "flashcard", "vocabId": "v-madzarska" },
+    { "id": "f-francija", "type": "flashcard", "vocabId": "v-francija" },
+    { "id": "f-ucitelj", "type": "flashcard", "vocabId": "v-ucitelj" },
+    { "id": "f-prodajalec", "type": "flashcard", "vocabId": "v-prodajalec" },
+    { "id": "f-prevajalec", "type": "flashcard", "vocabId": "v-prevajalec" },
+    { "id": "f-frizer", "type": "flashcard", "vocabId": "v-frizer" },
+    { "id": "f-natakar", "type": "flashcard", "vocabId": "v-natakar" },
+    { "id": "f-tajnik", "type": "flashcard", "vocabId": "v-tajnik" },
+    { "id": "f-student", "type": "flashcard", "vocabId": "v-student" },
+    { "id": "f-inzenir", "type": "flashcard", "vocabId": "v-inzenir" },
+    { "id": "f-jezik", "type": "flashcard", "vocabId": "v-jezik" },
+    { "id": "f-katere-jezike", "type": "flashcard", "vocabId": "v-katere-jezike" },
+
+    {
+      "id": "d-tecaj",
+      "type": "dialog",
+      "title": "Erster Tag im Sprachkurs",
+      "speakers": ["Luka", "Eva"],
+      "lines": [
+        { "speaker": "Luka", "sl": "Živjo! Jaz sem Luka.", "de": "Hallo! Ich bin Luka." },
+        { "speaker": "Eva", "sl": "Živjo, Luka. Jaz sem Eva. Me veseli.", "de": "Hallo, Luka. Ich bin Eva. Freut mich." },
+        { "speaker": "Luka", "sl": "Me veseli. Od kod {{0}}?", "answer": "si", "distractor": "ste", "de": "Freut mich. Woher kommst du?" },
+        { "speaker": "Eva", "sl": "Iz Nemčije, iz {{0}}. Pa ti?", "answer": "Berlina", "distractor": "Berlin", "de": "Aus Deutschland, aus Berlin. Und du?" },
+        { "speaker": "Luka", "sl": "Jaz sem iz Slovenije, iz Kranja.", "de": "Ich bin aus Slowenien, aus Kranj." },
+        { "speaker": "Eva", "sl": "Kaj si po {{0}}?", "answer": "poklicu", "distractor": "poklic", "de": "Was bist du von Beruf?" },
+        { "speaker": "Luka", "sl": "Študent sem. In ti?", "de": "Ich bin Student. Und du?" },
+        { "speaker": "Eva", "sl": "Jaz sem {{0}}. Delam v hotelu.", "answer": "natakarica", "distractor": "natakar", "de": "Ich bin Kellnerin. Ich arbeite in einem Hotel." },
+        { "speaker": "Luka", "sl": "Katere jezike govoriš?", "de": "Welche Sprachen sprichst du?" },
+        { "speaker": "Eva", "sl": "Nemško, angleško in malo {{0}}.", "answer": "slovensko", "distractor": "slovenski", "de": "Deutsch, Englisch und ein bisschen Slowenisch." }
+      ]
+    }
+  ]
+}

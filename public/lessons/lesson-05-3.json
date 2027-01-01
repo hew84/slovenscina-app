@@ -1,0 +1,58 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-05-3",
+  "title": "Razumem, ne razumem (3/3) – Zahlen, Alter & Verben",
+  "level": "A1",
+  "description": "Zahlen bis tausend, Alter und Verben im Präsens.",
+  "vocabulary": [
+    { "id": "v-imeti", "sl": "imeti, imam", "de": "haben, ich habe" },
+    { "id": "v-poslusati", "sl": "poslušati, poslušam", "de": "zuhören, ich höre zu" },
+    { "id": "v-govoriti", "sl": "govoriti, govorim", "de": "sprechen, ich spreche" },
+    { "id": "v-uciti-se", "sl": "učiti se, učim se", "de": "lernen, ich lerne" },
+    { "id": "v-studirati", "sl": "študirati, študiram", "de": "studieren, ich studiere" },
+    { "id": "v-star-sem", "sl": "Star sem … let.", "de": "Ich bin … Jahre alt.", "note": "Als Frau: Stara sem … let." },
+    { "id": "v-st-1-5", "sl": "ena, dve, tri, štiri, pet", "de": "eins, zwei, drei, vier, fünf" },
+    { "id": "v-st-6-10", "sl": "šest, sedem, osem, devet, deset", "de": "sechs, sieben, acht, neun, zehn" },
+    { "id": "v-st-11-13", "sl": "enajst, dvanajst, trinajst", "de": "elf, zwölf, dreizehn" },
+    { "id": "v-st-20-21", "sl": "dvajset, enaindvajset", "de": "zwanzig, einundzwanzig", "note": "Wie im Deutschen: erst die Einer, dann die Zehner." },
+    { "id": "v-st-30-50", "sl": "trideset, štirideset, petdeset", "de": "dreißig, vierzig, fünfzig" },
+    { "id": "v-st-100", "sl": "sto, dvesto, tisoč", "de": "hundert, zweihundert, tausend" }
+  ],
+  "exercises": [
+    { "id": "ch-govori", "type": "choice", "text": "Ana {{0}} slovensko in angleško.", "answer": "govori", "distractor": "govorim", "translation": "Ana spricht Slowenisch und Englisch." },
+    { "id": "ch-ucimo", "type": "choice", "text": "Mi se {{0}} slovensko.", "answer": "učimo", "distractor": "učite", "translation": "Wir lernen Slowenisch." },
+    { "id": "ch-poslusajo", "type": "choice", "text": "Študenti {{0}} učitelja.", "answer": "poslušajo", "distractor": "poslušate", "translation": "Die Studenten hören dem Lehrer zu." },
+    { "id": "ch-let", "type": "choice", "text": "Josh je star 27 {{0}}.", "answer": "let", "distractor": "leta", "translation": "Josh ist 27 Jahre alt." },
+    { "id": "ch-21", "type": "choice", "text": "Dvajset in ena je {{0}}.", "answer": "enaindvajset", "distractor": "dvaindvajset", "translation": "Zwanzig und eins ist einundzwanzig." },
+
+    { "id": "f-imeti", "type": "flashcard", "vocabId": "v-imeti" },
+    { "id": "f-poslusati", "type": "flashcard", "vocabId": "v-poslusati" },
+    { "id": "f-govoriti", "type": "flashcard", "vocabId": "v-govoriti" },
+    { "id": "f-uciti-se", "type": "flashcard", "vocabId": "v-uciti-se" },
+    { "id": "f-studirati", "type": "flashcard", "vocabId": "v-studirati" },
+    { "id": "f-star-sem", "type": "flashcard", "vocabId": "v-star-sem" },
+    { "id": "f-st-1-5", "type": "flashcard", "vocabId": "v-st-1-5" },
+    { "id": "f-st-6-10", "type": "flashcard", "vocabId": "v-st-6-10" },
+    { "id": "f-st-11-13", "type": "flashcard", "vocabId": "v-st-11-13" },
+    { "id": "f-st-20-21", "type": "flashcard", "vocabId": "v-st-20-21" },
+    { "id": "f-st-30-50", "type": "flashcard", "vocabId": "v-st-30-50" },
+    { "id": "f-st-100", "type": "flashcard", "vocabId": "v-st-100" },
+
+    {
+      "id": "d-nov-v-razredu",
+      "type": "dialog",
+      "title": "Neu in der Klasse",
+      "speakers": ["Sara", "Ivan"],
+      "lines": [
+        { "speaker": "Sara", "sl": "Živjo! A si ti nov v razredu?", "de": "Hallo! Bist du neu in der Klasse?" },
+        { "speaker": "Ivan", "sl": "Ja. Jaz sem Ivan, iz Hrvaške. Star {{0}} 25 let.", "answer": "sem", "distractor": "si", "de": "Ja. Ich bin Ivan, aus Kroatien. Ich bin 25 Jahre alt." },
+        { "speaker": "Sara", "sl": "Jaz sem Sara. Ti je Slovenija všeč?", "de": "Ich bin Sara. Gefällt dir Slowenien?" },
+        { "speaker": "Ivan", "sl": "Ja, zelo. Ampak slovensko {{0}} samo malo.", "answer": "govorim", "distractor": "govoriš", "de": "Ja, sehr. Aber ich spreche nur ein bisschen Slowenisch." },
+        { "speaker": "Sara", "sl": "Ni problema. Kakšna je tvoja telefonska številka?", "de": "Kein Problem. Wie ist deine Telefonnummer?" },
+        { "speaker": "Ivan", "sl": "Nič štiri ena, tri dva {{0}}, ena pet sedem.", "answer": "šest", "distractor": "sedem", "de": "041 326 157" },
+        { "speaker": "Sara", "sl": "Hvala. Se vidiva jutri!", "de": "Danke. Wir sehen uns morgen!" },
+        { "speaker": "Ivan", "sl": "Ja, do jutri!", "de": "Ja, bis morgen!" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-09-1",
+  "title": "Družinski album (1/3) – Familie & Aussehen",
+  "level": "A1",
+  "description": "Familie vorstellen und Personen beschreiben – mit Akkusativ bei Lebewesen (brata, psa).",
+  "vocabulary": [
+    { "id": "v-starsi", "sl": "starši: mama, oče", "de": "Eltern: Mama, Vater" },
+    { "id": "v-zena-moz", "sl": "žena, mož", "de": "Ehefrau, Ehemann" },
+    { "id": "v-hcerka-sin", "sl": "hčerka, sin", "de": "Tochter, Sohn" },
+    { "id": "v-babica-dedek", "sl": "babica, dedek", "de": "Oma, Opa" },
+    { "id": "v-teta-stric", "sl": "teta, stric", "de": "Tante, Onkel" },
+    { "id": "v-punca-fant", "sl": "punca, fant", "de": "Freundin, Freund", "note": "Im Sinne von Partnerin, Partner. Auch: Mädchen, Junge." },
+    { "id": "v-pes-macka", "sl": "pes, mačka", "de": "Hund, Katze" },
+    { "id": "v-star-mlad", "sl": "star, mlad", "de": "alt, jung" },
+    { "id": "v-visok", "sl": "visok, majhen", "de": "groß (Person), klein" },
+    { "id": "v-debel", "sl": "debel, suh, vitek", "de": "dick, dünn, schlank" },
+    { "id": "v-lep-grd", "sl": "lep, grd", "de": "schön, hässlich" },
+    { "id": "v-lasje", "sl": "lasje: kratki, dolgi", "de": "Haare: kurz, lang" },
+    { "id": "v-svetli", "sl": "svetli, temni lasje", "de": "helle, dunkle Haare" },
+    { "id": "v-modre-oci", "sl": "Ima modre oči in dolge lase.", "de": "Er / Sie hat blaue Augen und lange Haare." },
+    { "id": "v-nas-vas", "sl": "naš, vaš, njihov", "de": "unser, euer / Ihr, ihr (Mehrzahl)" },
+    { "id": "v-goranov", "sl": "Petrov brat, Majina sestra", "de": "Peters Bruder, Majas Schwester" }
+  ],
+  "exercises": [
+    { "id": "ch-brata", "type": "choice", "text": "Ana ima {{0}}.", "answer": "brata", "distractor": "brat", "translation": "Ana hat einen Bruder." },
+    { "id": "ch-majhnega", "type": "choice", "text": "Imam {{0}} psa.", "answer": "majhnega", "distractor": "majhen", "translation": "Ich habe einen kleinen Hund." },
+    { "id": "ch-avto", "type": "choice", "text": "Marko ima nov {{0}}.", "answer": "avto", "distractor": "avta", "translation": "Marko hat ein neues Auto." },
+    { "id": "ch-petrova", "type": "choice", "text": "To je {{0}} sestra.", "answer": "Petrova", "distractor": "Petrov", "translation": "Das ist Peters Schwester." },
+    { "id": "ch-nasa", "type": "choice", "text": "To je {{0}} hiša.", "answer": "naša", "distractor": "naš", "translation": "Das ist unser Haus." },
+    { "id": "ch-mlada", "type": "choice", "text": "Dedek je star, babica pa je še {{0}}.", "answer": "mlada", "distractor": "mlad", "translation": "Der Opa ist alt, aber die Oma ist noch jung." },
+    { "id": "ch-svetle", "type": "choice", "text": "Ima dolge {{0}} lase.", "answer": "svetle", "distractor": "svetli", "translation": "Sie hat lange helle Haare." },
+
+    { "id": "f-starsi", "type": "flashcard", "vocabId": "v-starsi" },
+    { "id": "f-zena-moz", "type": "flashcard", "vocabId": "v-zena-moz" },
+    { "id": "f-hcerka-sin", "type": "flashcard", "vocabId": "v-hcerka-sin" },
+    { "id": "f-babica-dedek", "type": "flashcard", "vocabId": "v-babica-dedek" },
+    { "id": "f-teta-stric", "type": "flashcard", "vocabId": "v-teta-stric" },
+    { "id": "f-punca-fant", "type": "flashcard", "vocabId": "v-punca-fant" },
+    { "id": "f-pes-macka", "type": "flashcard", "vocabId": "v-pes-macka" },
+    { "id": "f-star-mlad", "type": "flashcard", "vocabId": "v-star-mlad" },
+    { "id": "f-visok", "type": "flashcard", "vocabId": "v-visok" },
+    { "id": "f-debel", "type": "flashcard", "vocabId": "v-debel" },
+    { "id": "f-lep-grd", "type": "flashcard", "vocabId": "v-lep-grd" },
+    { "id": "f-lasje", "type": "flashcard", "vocabId": "v-lasje" },
+    { "id": "f-svetli", "type": "flashcard", "vocabId": "v-svetli" },
+    { "id": "f-modre-oci", "type": "flashcard", "vocabId": "v-modre-oci" },
+    { "id": "f-nas-vas", "type": "flashcard", "vocabId": "v-nas-vas" },
+    { "id": "f-goranov", "type": "flashcard", "vocabId": "v-goranov" },
+
+    {
+      "id": "d-album",
+      "type": "dialog",
+      "title": "Das Familienalbum",
+      "speakers": ["Eva", "Nik"],
+      "lines": [
+        { "speaker": "Eva", "sl": "Kdo je to na sliki?", "de": "Wer ist das auf dem Bild?" },
+        { "speaker": "Nik", "sl": "To je moja {{0}}, Ana. Stara je deset let.", "answer": "hčerka", "distractor": "sin", "de": "Das ist meine Tochter Ana. Sie ist zehn Jahre alt." },
+        { "speaker": "Eva", "sl": "Kako je lepa! Ima dolge svetle lase.", "de": "Wie hübsch sie ist! Sie hat lange helle Haare." },
+        { "speaker": "Nik", "sl": "Ja, in modre oči, kot njena {{0}}.", "answer": "mama", "distractor": "oče", "de": "Ja, und blaue Augen, wie ihre Mama." },
+        { "speaker": "Eva", "sl": "In ta fant?", "de": "Und dieser Junge?" },
+        { "speaker": "Nik", "sl": "To je moj sin Jure. Rad igra nogomet in ima {{0}} psa.", "answer": "velikega", "distractor": "velik", "de": "Das ist mein Sohn Jure. Er spielt gern Fußball und hat einen großen Hund." },
+        { "speaker": "Eva", "sl": "Imaš res lepo družino!", "de": "Du hast wirklich eine schöne Familie!" }
+      ]
+    }
+  ]
+}

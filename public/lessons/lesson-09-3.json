@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-09-3",
+  "title": "Družinski album (3/3) – Hochzeit & Körper",
+  "level": "A1",
+  "description": "Auf einer Feier, Körperteile und Schmerzen – mit den Pronomen „ga“ und „jo“.",
+  "vocabulary": [
+    { "id": "v-poroka", "sl": "poroka", "de": "Hochzeit" },
+    { "id": "v-na-zdravje", "sl": "Na zdravje!", "de": "Prost! / Zum Wohl!" },
+    { "id": "v-porociti-se", "sl": "poročiti se, poročim se", "de": "heiraten, ich heirate" },
+    { "id": "v-lociti-se", "sl": "ločiti se, ločim se", "de": "sich scheiden lassen" },
+    { "id": "v-srecati", "sl": "srečati, srečam", "de": "treffen, ich treffe" },
+    { "id": "v-poznati", "sl": "poznati, poznam", "de": "kennen, ich kenne" },
+    { "id": "v-plesati", "sl": "plesati, plešem", "de": "tanzen, ich tanze" },
+    { "id": "v-glava", "sl": "glava, roka", "de": "Kopf, Hand / Arm" },
+    { "id": "v-noga", "sl": "noga, trebuh", "de": "Bein / Fuß, Bauch" },
+    { "id": "v-hrbet", "sl": "hrbet, oči", "de": "Rücken, Augen" },
+    { "id": "v-glava-me-boli", "sl": "Glava me boli.", "de": "Ich habe Kopfschmerzen." },
+    { "id": "v-bolan", "sl": "Bolan sem.", "de": "Ich bin krank.", "note": "Als Frau: Bolna sem." }
+  ],
+  "exercises": [
+    { "id": "ch-jo", "type": "choice", "text": "To je moja sestra. Vidim {{0}} vsak dan.", "answer": "jo", "distractor": "ga", "translation": "Das ist meine Schwester. Ich sehe sie jeden Tag." },
+    { "id": "ch-ga", "type": "choice", "text": "Kje je moj telefon? – Ne vem, ne vidim {{0}}.", "answer": "ga", "distractor": "jo", "translation": "Wo ist mein Handy? – Ich weiß nicht, ich sehe es nicht." },
+    { "id": "ch-porocita", "type": "choice", "text": "Maja in Tim se {{0}} junija.", "answer": "poročita", "distractor": "poročiva", "translation": "Maja und Tim heiraten im Juni." },
+    { "id": "ch-glava", "type": "choice", "text": "{{0}} me boli.", "answer": "Glava", "distractor": "Glavo", "translation": "Ich habe Kopfschmerzen." },
+
+    { "id": "f-poroka", "type": "flashcard", "vocabId": "v-poroka" },
+    { "id": "f-na-zdravje", "type": "flashcard", "vocabId": "v-na-zdravje" },
+    { "id": "f-porociti-se", "type": "flashcard", "vocabId": "v-porociti-se" },
+    { "id": "f-lociti-se", "type": "flashcard", "vocabId": "v-lociti-se" },
+    { "id": "f-srecati", "type": "flashcard", "vocabId": "v-srecati" },
+    { "id": "f-poznati", "type": "flashcard", "vocabId": "v-poznati" },
+    { "id": "f-plesati", "type": "flashcard", "vocabId": "v-plesati" },
+    { "id": "f-glava", "type": "flashcard", "vocabId": "v-glava" },
+    { "id": "f-noga", "type": "flashcard", "vocabId": "v-noga" },
+    { "id": "f-hrbet", "type": "flashcard", "vocabId": "v-hrbet" },
+    { "id": "f-glava-me-boli", "type": "flashcard", "vocabId": "v-glava-me-boli" },
+    { "id": "f-bolan", "type": "flashcard", "vocabId": "v-bolan" },
+
+    {
+      "id": "d-zabava",
+      "type": "dialog",
+      "title": "Auf der Hochzeitsfeier",
+      "speakers": ["Gospod Horvat", "Gospa Zupan"],
+      "lines": [
+        { "speaker": "Gospod Horvat", "sl": "Dober večer, gospa Zupan. Ali {{0}} plešete?", "answer": "radi", "distractor": "rad", "de": "Guten Abend, Frau Zupan. Tanzen Sie gern?" },
+        { "speaker": "Gospa Zupan", "sl": "Ja, zelo. Ampak danes me boli {{0}}.", "answer": "noga", "distractor": "nogo", "de": "Ja, sehr. Aber heute tut mir das Bein weh." },
+        { "speaker": "Gospod Horvat", "sl": "Škoda. Potem pa na zdravje!", "de": "Schade. Dann eben: Prost!" },
+        { "speaker": "Gospa Zupan", "sl": "Na zdravje! Ali poznate Majo in Tima?", "de": "Prost! Kennen Sie Maja und Tim?" },
+        { "speaker": "Gospod Horvat", "sl": "Ja, Tima {{0}} že dolgo.", "answer": "poznam", "distractor": "pozna", "de": "Ja, Tim kenne ich schon lange." },
+        { "speaker": "Gospa Zupan", "sl": "Lep par sta. Vse {{0}} jima!", "answer": "najboljše", "distractor": "najboljši", "de": "Sie sind ein schönes Paar. Alles Gute für die beiden!" }
+      ]
+    }
+  ]
+}

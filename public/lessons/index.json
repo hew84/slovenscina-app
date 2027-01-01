@@ -30,58 +30,160 @@
     "description": "Eigene Übungen zu den Kapiteln 1 bis 9. Kein offizielles Begleitmaterial zum Lehrbuch.",
     "lessons": [
       {
-        "id": "lesson-01",
-        "title": "Dober dan! – Kennenlernen",
+        "id": "lesson-01-1",
+        "title": "Dober dan! (1/3) – Begrüßen & Vorstellen",
         "level": "A1",
-        "description": "Begrüßen, sich vorstellen, Herkunft, Länder und Nationalitäten, Berufe und persönliche Daten – mit „biti“ und „ti“/„vi“."
+        "description": "Grüßen, sich vorstellen und fragen, wie es geht, Freunde und Nachbarn."
       },
       {
-        "id": "lesson-05",
-        "title": "Razumem, ne razumem – Im Sprachkurs",
+        "id": "lesson-01-2",
+        "title": "Dober dan! (2/3) – Länder, Berufe & Sprachen",
         "level": "A1",
-        "description": "Nachfragen, wenn man nicht versteht, Dinge im Klassenzimmer, Zahlen und Alter, Verben im Präsens."
+        "description": "Herkunft, Nationalitäten, Berufe und Sprachen – mit „biti“ und „iz“ + Genitiv."
       },
       {
-        "id": "lesson-06",
-        "title": "Moja ulica – In der Stadt",
+        "id": "lesson-01-3",
+        "title": "Dober dan! (3/3) – Persönliche Daten",
         "level": "A1",
-        "description": "Orte in der Stadt, Schilder, nach dem Weg fragen, Besuch, Adjektive sowie Ein-, Zwei- und Mehrzahl."
+        "description": "Name, Adresse und E-Mail angeben in der Sie-Form, „mein“, „dein“, „Ihr“."
       },
       {
-        "id": "lesson-07",
-        "title": "Mmm … kava! – Essen & Trinken",
+        "id": "lesson-05-1",
+        "title": "Razumem, ne razumem (1/3) – Nachfragen im Kurs",
         "level": "A1",
-        "description": "Im Café bestellen, einladen und bezahlen, einkaufen, Mahlzeiten, Geschmack und Farben – mit Akkusativ (kavo) und Preisen."
+        "description": "Nachfragen, wenn man nicht versteht, und Anweisungen im Unterricht."
       },
       {
-        "id": "lesson-08",
-        "title": "Danes je moj dan – Tagesablauf",
+        "id": "lesson-05-2",
+        "title": "Razumem, ne razumem (2/3) – Im Klassenzimmer",
         "level": "A1",
-        "description": "Wochentage, Uhrzeit, Tagesablauf, wie oft, Wetter und Kleidung – mit Akkusativ und „v/na“ + Akkusativ."
+        "description": "Dinge und Personen benennen: „Kaj je to?“ und „Kdo je to?“, sagen, was einem gefällt."
       },
       {
-        "id": "lesson-09",
-        "title": "Družinski album – Familie & Feste",
+        "id": "lesson-05-3",
+        "title": "Razumem, ne razumem (3/3) – Zahlen, Alter & Verben",
         "level": "A1",
-        "description": "Familie, Feste und Glückwünsche, Aussehen und Körper – mit Akkusativ (dobrega prijatelja), Pronomen (ga, jo) und Possessiva."
+        "description": "Zahlen bis tausend, Alter und Verben im Präsens."
       },
       {
-        "id": "lesson-10",
-        "title": "Kariera ali …? – Beruf & Vergangenheit",
+        "id": "lesson-06-1",
+        "title": "Moja ulica (1/3) – Nach dem Weg fragen",
         "level": "A1",
-        "description": "Telefonieren im Büro, über Arbeit und Ausbildung sprechen – mit Vergangenheit (delal/delala sem) und Lokativ (v službi, na morju, pri zdravniku)."
+        "description": "Wege erfragen und beschreiben, Richtungen und wichtige Ziele."
       },
       {
-        "id": "lesson-11",
-        "title": "Tukaj sem doma – Wohnen",
+        "id": "lesson-06-2",
+        "title": "Moja ulica (2/3) – Orte & Schilder",
         "level": "A1",
-        "description": "Wohnung und Zimmer, Möbel und Geräte, Wohnungsanzeigen, Probleme in der Wohnung – mit Genitiv (nimam avta, brez interneta, iz Novega mesta)."
+        "description": "Geschäfte, Lokale und Einrichtungen, Schilder verstehen, erzählen, wo man wohnt."
       },
       {
-        "id": "lesson-12",
-        "title": "V prostem času – Freizeit & Pläne",
+        "id": "lesson-06-3",
+        "title": "Moja ulica (3/3) – Zu Besuch",
         "level": "A1",
-        "description": "Sport, Jahreszeiten, Hobbys, Uhrzeit (pol, čez, do), Datum und Verabredungen – mit Futur (bom delal/delala)."
+        "description": "Besuch empfangen, Wohnung und Mitbewohner beschreiben – mit Adjektiven, Zweizahl und Mehrzahl."
+      },
+      {
+        "id": "lesson-07-1",
+        "title": "Mmm … kava! (1/3) – Im Café",
+        "level": "A1",
+        "description": "Getränke bestellen, nachfragen und bezahlen – mit Akkusativ (kavo)."
+      },
+      {
+        "id": "lesson-07-2",
+        "title": "Mmm … kava! (2/3) – Einladen & Essen gehen",
+        "level": "A1",
+        "description": "Jemanden einladen, zusagen und absagen, Speisen und Mahlzeiten."
+      },
+      {
+        "id": "lesson-07-3",
+        "title": "Mmm … kava! (3/3) – Einkaufen, Geschmack & Farben",
+        "level": "A1",
+        "description": "Lebensmittel einkaufen, Preise (evro, evra, evrov), Geschmack und Farben."
+      },
+      {
+        "id": "lesson-08-1",
+        "title": "Danes je moj dan (1/3) – Uhrzeit & Morgen",
+        "level": "A1",
+        "description": "Uhrzeit, Tageszeiten und der Ablauf am Morgen."
+      },
+      {
+        "id": "lesson-08-2",
+        "title": "Danes je moj dan (2/3) – Gewohnheiten",
+        "level": "A1",
+        "description": "Wie oft und wie regelmäßig: immer, manchmal, nie, zweimal pro Woche."
+      },
+      {
+        "id": "lesson-08-3",
+        "title": "Danes je moj dan (3/3) – Woche, Wetter & Kleidung",
+        "level": "A1",
+        "description": "Wochentage, Pläne fürs Wochenende, Wetter, Kleidung und Stimmung."
+      },
+      {
+        "id": "lesson-09-1",
+        "title": "Družinski album (1/3) – Familie & Aussehen",
+        "level": "A1",
+        "description": "Familie vorstellen und Personen beschreiben – mit Akkusativ bei Lebewesen (brata, psa)."
+      },
+      {
+        "id": "lesson-09-2",
+        "title": "Družinski album (2/3) – Geburtstag & Glückwünsche",
+        "level": "A1",
+        "description": "Einladen, gratulieren und Feste feiern – mit den Pronomen „me“, „te“, „vas“."
+      },
+      {
+        "id": "lesson-09-3",
+        "title": "Družinski album (3/3) – Hochzeit & Körper",
+        "level": "A1",
+        "description": "Auf einer Feier, Körperteile und Schmerzen – mit den Pronomen „ga“ und „jo“."
+      },
+      {
+        "id": "lesson-10-1",
+        "title": "Kariera ali …? (1/2) – Telefon & Arbeitsplatz",
+        "level": "A1",
+        "description": "Telefonieren im Büro und Orte angeben – mit Lokativ (v službi, na morju, pri zdravniku)."
+      },
+      {
+        "id": "lesson-10-2",
+        "title": "Kariera ali …? (2/2) – Ausbildung & Vergangenheit",
+        "level": "A1",
+        "description": "Über Arbeit, Studium und gestern erzählen – mit Vergangenheit (delal/delala sem)."
+      },
+      {
+        "id": "lesson-11-1",
+        "title": "Tukaj sem doma (1/3) – Zimmer & Möbel",
+        "level": "A1",
+        "description": "Räume, Möbel und Geräte, sagen, was wo steht – mit „brez“ + Genitiv."
+      },
+      {
+        "id": "lesson-11-2",
+        "title": "Tukaj sem doma (2/3) – Eine Wohnung suchen",
+        "level": "A1",
+        "description": "Wohnungsanzeigen verstehen und nachfragen – mit Genitiv nach „nimam“."
+      },
+      {
+        "id": "lesson-11-3",
+        "title": "Tukaj sem doma (3/3) – Probleme & Alltag",
+        "level": "A1",
+        "description": "Etwas ist kaputt oder verloren, um Hilfe bitten – mit Genitiv und verneinten Pronomen."
+      },
+      {
+        "id": "lesson-12-1",
+        "title": "V prostem času (1/3) – Ausgehen & Uhrzeit",
+        "level": "A1",
+        "description": "Sich verabreden, Anfang und Dauer – Uhrzeit mit „pol“, „čez“ und „do“."
+      },
+      {
+        "id": "lesson-12-2",
+        "title": "V prostem času (2/3) – Sport, Jahreszeiten & Futur",
+        "level": "A1",
+        "description": "Sportarten, Jahreszeiten und Natur, Pläne machen – mit Futur (bom delal/delala)."
+      },
+      {
+        "id": "lesson-12-3",
+        "title": "V prostem času (3/3) – Hobbys & Datum",
+        "level": "A1",
+        "description": "Über Interessen sprechen, Monate, Datum und regelmäßige Termine."
       }
     ]
   },

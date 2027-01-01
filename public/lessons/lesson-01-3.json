@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-01-3",
+  "title": "Dober dan! (3/3) – Persönliche Daten",
+  "level": "A1",
+  "description": "Name, Adresse und E-Mail angeben in der Sie-Form, „mein“, „dein“, „Ihr“.",
+  "vocabulary": [
+    { "id": "v-kako-se-pisete", "sl": "Kako se pišete?", "de": "Wie ist Ihr Nachname?", "note": "Unter Freunden: Kako se pišeš?" },
+    { "id": "v-ime-priimek", "sl": "ime, priimek", "de": "Vorname, Nachname" },
+    { "id": "v-spol", "sl": "spol: moški, ženski", "de": "Geschlecht: männlich, weiblich" },
+    { "id": "v-datum-rojstva", "sl": "datum rojstva", "de": "Geburtsdatum" },
+    { "id": "v-naslov", "sl": "naslov, ulica", "de": "Adresse, Straße" },
+    { "id": "v-kraj", "sl": "kraj, mesto", "de": "Ort, Stadt" },
+    { "id": "v-drzava", "sl": "država", "de": "Land, Staat" },
+    { "id": "v-podpis", "sl": "podpis", "de": "Unterschrift" },
+    { "id": "v-e-naslov", "sl": "e-naslov", "de": "E-Mail-Adresse", "note": "@ = afna, . = pika" },
+    { "id": "v-spletna-stran", "sl": "spletna stran", "de": "Webseite" },
+    { "id": "v-gospod", "sl": "gospod, gospa", "de": "Herr, Frau" },
+    { "id": "v-moj-tvoj", "sl": "moj, tvoj", "de": "mein, dein" },
+    { "id": "v-njegov-njen", "sl": "njegov, njen", "de": "sein, ihr" },
+    { "id": "v-vas", "sl": "vaš", "de": "Ihr, euer" }
+  ],
+  "exercises": [
+    { "id": "ch-kako-vam", "type": "choice", "text": "Kako {{0}} je ime?", "answer": "vam", "distractor": "ti", "translation": "Wie heißen Sie?" },
+    { "id": "ch-ste-iz", "type": "choice", "text": "Ali {{0}} iz Ljubljane, gospa Kos?", "answer": "ste", "distractor": "si", "translation": "Kommen Sie aus Ljubljana, Frau Kos?" },
+    { "id": "ch-nisem", "type": "choice", "text": "Ne, {{0}} iz Ljubljane, sem iz Celja.", "answer": "nisem", "distractor": "ni", "translation": "Nein, ich bin nicht aus Ljubljana, ich bin aus Celje." },
+
+    { "id": "f-kako-se-pisete", "type": "flashcard", "vocabId": "v-kako-se-pisete" },
+    { "id": "f-ime-priimek", "type": "flashcard", "vocabId": "v-ime-priimek" },
+    { "id": "f-spol", "type": "flashcard", "vocabId": "v-spol" },
+    { "id": "f-datum-rojstva", "type": "flashcard", "vocabId": "v-datum-rojstva" },
+    { "id": "f-naslov", "type": "flashcard", "vocabId": "v-naslov" },
+    { "id": "f-kraj", "type": "flashcard", "vocabId": "v-kraj" },
+    { "id": "f-drzava", "type": "flashcard", "vocabId": "v-drzava" },
+    { "id": "f-podpis", "type": "flashcard", "vocabId": "v-podpis" },
+    { "id": "f-e-naslov", "type": "flashcard", "vocabId": "v-e-naslov" },
+    { "id": "f-spletna-stran", "type": "flashcard", "vocabId": "v-spletna-stran" },
+    { "id": "f-gospod", "type": "flashcard", "vocabId": "v-gospod" },
+    { "id": "f-moj-tvoj", "type": "flashcard", "vocabId": "v-moj-tvoj" },
+    { "id": "f-njegov-njen", "type": "flashcard", "vocabId": "v-njegov-njen" },
+    { "id": "f-vas", "type": "flashcard", "vocabId": "v-vas" },
+
+    {
+      "id": "d-recepcija",
+      "type": "dialog",
+      "title": "An der Rezeption",
+      "speakers": ["Receptorka", "Gospod Weber"],
+      "lines": [
+        { "speaker": "Receptorka", "sl": "Dober dan. Kako vam je ime?", "de": "Guten Tag. Wie heißen Sie?" },
+        { "speaker": "Gospod Weber", "sl": "Thomas.", "de": "Thomas." },
+        { "speaker": "Receptorka", "sl": "Kako se {{0}}?", "answer": "pišete", "distractor": "pišeš", "de": "Wie ist Ihr Nachname?" },
+        { "speaker": "Gospod Weber", "sl": "Weber.", "de": "Weber." },
+        { "speaker": "Receptorka", "sl": "Od kod {{0}}?", "answer": "ste", "distractor": "si", "de": "Woher kommen Sie?" },
+        { "speaker": "Gospod Weber", "sl": "Iz Avstrije, iz Gradca.", "de": "Aus Österreich, aus Graz." },
+        { "speaker": "Receptorka", "sl": "Kaj ste po poklicu?", "de": "Was sind Sie von Beruf?" },
+        { "speaker": "Gospod Weber", "sl": "Po poklicu {{0}} inženir.", "answer": "sem", "distractor": "je", "de": "Ich bin Ingenieur von Beruf." },
+        { "speaker": "Receptorka", "sl": "In vaš e-naslov?", "de": "Und Ihre E-Mail-Adresse?" },
+        { "speaker": "Gospod Weber", "sl": "thomas pika weber {{0}} gmail pika com.", "answer": "afna", "distractor": "pika", "de": "thomas.weber@gmail.com" },
+        { "speaker": "Receptorka", "sl": "Hvala. Nasvidenje!", "de": "Danke. Auf Wiedersehen!" }
+      ]
+    }
+  ]
+}

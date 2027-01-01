@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-05-1",
+  "title": "Razumem, ne razumem (1/3) – Nachfragen im Kurs",
+  "level": "A1",
+  "description": "Nachfragen, wenn man nicht versteht, und Anweisungen im Unterricht.",
+  "vocabulary": [
+    { "id": "v-ne-razumem", "sl": "Oprostite, ne razumem.", "de": "Entschuldigung, ich verstehe nicht.", "note": "Unter Freunden: Oprosti, ne razumem." },
+    { "id": "v-ponovite", "sl": "A lahko ponovite?", "de": "Können Sie das wiederholen?", "note": "Unter Freunden: A lahko ponoviš?" },
+    { "id": "v-pocasi", "sl": "Bolj počasi, prosim.", "de": "Langsamer, bitte." },
+    { "id": "v-kako-se-rece", "sl": "Kako se reče … po slovensko?", "de": "Wie sagt man … auf Slowenisch?" },
+    { "id": "v-kaj-pomeni", "sl": "Kaj pomeni …?", "de": "Was bedeutet …?" },
+    { "id": "v-ne-vem", "sl": "Ne vem.", "de": "Ich weiß es nicht." },
+    { "id": "v-mogoce", "sl": "Mogoče.", "de": "Vielleicht." },
+    { "id": "v-razumeti", "sl": "razumeti, razumem", "de": "verstehen, ich verstehe" },
+    { "id": "v-vedeti", "sl": "vedeti, vem", "de": "wissen, ich weiß" },
+    { "id": "v-ponoviti", "sl": "ponoviti, ponovim", "de": "wiederholen, ich wiederhole" },
+    { "id": "v-reci", "sl": "reči, rečem", "de": "sagen, ich sage" },
+    { "id": "v-odgovoriti", "sl": "odgovoriti, odgovorim", "de": "antworten, ich antworte" },
+    { "id": "v-narediti", "sl": "narediti, naredim", "de": "machen, ich mache" },
+    { "id": "v-odpreti", "sl": "odpreti, odprem", "de": "öffnen, ich öffne" },
+    { "id": "v-zapreti", "sl": "zapreti, zaprem", "de": "schließen, ich schließe" },
+    { "id": "v-delovni-zvezek", "sl": "delovni zvezek", "de": "Arbeitsheft" },
+    { "id": "v-stran", "sl": "stran", "de": "Seite" },
+    { "id": "v-vaja", "sl": "vaja", "de": "Übung" }
+  ],
+  "exercises": [
+    { "id": "ch-ne-razumem", "type": "choice", "text": "Oprostite, ne {{0}}.", "answer": "razumem", "distractor": "razume", "translation": "Entschuldigung, ich verstehe nicht." },
+    { "id": "ch-ponovite", "type": "choice", "text": "A lahko {{0}}, prosim?", "answer": "ponovite", "distractor": "ponoviš", "translation": "Können Sie das bitte wiederholen?" },
+    { "id": "ch-rece", "type": "choice", "text": "Kako se {{0}} to po slovensko?", "answer": "reče", "distractor": "rečem", "translation": "Wie sagt man das auf Slowenisch?" },
+    { "id": "ch-ne-vem", "type": "choice", "text": "Ne {{0}}.", "answer": "vem", "distractor": "ve", "translation": "Ich weiß es nicht." },
+    { "id": "ch-strani", "type": "choice", "text": "Odprite knjigo na {{0}} 12.", "answer": "strani", "distractor": "stran", "translation": "Öffnen Sie das Buch auf Seite 12." },
+
+    { "id": "f-ne-razumem", "type": "flashcard", "vocabId": "v-ne-razumem" },
+    { "id": "f-ponovite", "type": "flashcard", "vocabId": "v-ponovite" },
+    { "id": "f-pocasi", "type": "flashcard", "vocabId": "v-pocasi" },
+    { "id": "f-kako-se-rece", "type": "flashcard", "vocabId": "v-kako-se-rece" },
+    { "id": "f-kaj-pomeni", "type": "flashcard", "vocabId": "v-kaj-pomeni" },
+    { "id": "f-ne-vem", "type": "flashcard", "vocabId": "v-ne-vem" },
+    { "id": "f-mogoce", "type": "flashcard", "vocabId": "v-mogoce" },
+    { "id": "f-razumeti", "type": "flashcard", "vocabId": "v-razumeti" },
+    { "id": "f-vedeti", "type": "flashcard", "vocabId": "v-vedeti" },
+    { "id": "f-ponoviti", "type": "flashcard", "vocabId": "v-ponoviti" },
+    { "id": "f-reci", "type": "flashcard", "vocabId": "v-reci" },
+    { "id": "f-odgovoriti", "type": "flashcard", "vocabId": "v-odgovoriti" },
+    { "id": "f-narediti", "type": "flashcard", "vocabId": "v-narediti" },
+    { "id": "f-odpreti", "type": "flashcard", "vocabId": "v-odpreti" },
+    { "id": "f-zapreti", "type": "flashcard", "vocabId": "v-zapreti" },
+    { "id": "f-delovni-zvezek", "type": "flashcard", "vocabId": "v-delovni-zvezek" },
+    { "id": "f-stran", "type": "flashcard", "vocabId": "v-stran" },
+    { "id": "f-vaja", "type": "flashcard", "vocabId": "v-vaja" },
+
+    {
+      "id": "d-ne-razumem",
+      "type": "dialog",
+      "title": "Ich verstehe nicht",
+      "speakers": ["Učiteljica", "Tom"],
+      "lines": [
+        { "speaker": "Učiteljica", "sl": "Dober dan. Odprite delovni zvezek na strani osem.", "de": "Guten Tag. Öffnen Sie das Arbeitsheft auf Seite acht." },
+        { "speaker": "Tom", "sl": "Oprostite, ne {{0}}. A lahko ponovite?", "answer": "razumem", "distractor": "razume", "de": "Entschuldigung, ich verstehe nicht. Können Sie das wiederholen?" },
+        { "speaker": "Učiteljica", "sl": "Seveda. Delovni zvezek, stran osem.", "de": "Natürlich. Arbeitsheft, Seite acht." },
+        { "speaker": "Tom", "sl": "Hvala. Kaj {{0}} »zvezek«?", "answer": "pomeni", "distractor": "pomenim", "de": "Danke. Was bedeutet »zvezek«?" },
+        { "speaker": "Učiteljica", "sl": "Po nemško je to »Heft«.", "de": "Auf Deutsch ist das »Heft«." },
+        { "speaker": "Tom", "sl": "Aha, zdaj {{0}}!", "answer": "razumem", "distractor": "razumete", "de": "Ach so, jetzt verstehe ich!" },
+        { "speaker": "Učiteljica", "sl": "Super. Naredite vajo dve.", "de": "Super. Machen Sie Übung zwei." }
+      ]
+    }
+  ]
+}

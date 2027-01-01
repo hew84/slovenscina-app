@@ -1,0 +1,62 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-12-3",
+  "title": "V prostem času (3/3) – Hobbys & Datum",
+  "level": "A1",
+  "description": "Über Interessen sprechen, Monate, Datum und regelmäßige Termine.",
+  "vocabulary": [
+    { "id": "v-prosti-cas", "sl": "Kaj delaš v prostem času?", "de": "Was machst du in deiner Freizeit?" },
+    { "id": "v-rad-potujem", "sl": "Rad potujem.", "de": "Ich reise gern.", "note": "Als Frau: Rada potujem." },
+    { "id": "v-zanimajo", "sl": "Zanimajo me galerije.", "de": "Mich interessieren Galerien." },
+    { "id": "v-ne-zanima", "sl": "Šport me ne zanima.", "de": "Sport interessiert mich nicht." },
+    { "id": "v-vsec-so", "sl": "Všeč so mi gore.", "de": "Mir gefallen die Berge." },
+    { "id": "v-hobi", "sl": "Moj hobi je nogomet.", "de": "Mein Hobby ist Fußball." },
+    { "id": "v-potovati", "sl": "potovati, potujem", "de": "reisen, ich reise" },
+    { "id": "v-zivalski-vrt", "sl": "živalski vrt", "de": "Zoo" },
+    { "id": "v-ob-ponedeljkih", "sl": "ob ponedeljkih, ob sobotah", "de": "montags, samstags" },
+    { "id": "v-meseci-1", "sl": "januar, februar, marec, april", "de": "Januar, Februar, März, April" },
+    { "id": "v-meseci-2", "sl": "maj, junij, julij, avgust", "de": "Mai, Juni, Juli, August" },
+    { "id": "v-meseci-3", "sl": "september, oktober, november, december", "de": "September, Oktober, November, Dezember" },
+    { "id": "v-danes-je", "sl": "Danes je prvi januar.", "de": "Heute ist der erste Januar." },
+    { "id": "v-datum", "sl": "prvega januarja, petega marca", "de": "am ersten Januar, am fünften März" }
+  ],
+  "exercises": [
+    { "id": "ch-torkih", "type": "choice", "text": "Tenis igram ob {{0}}.", "answer": "torkih", "distractor": "torek", "translation": "Dienstags spiele ich Tennis." },
+    { "id": "ch-maja", "type": "choice", "text": "Rojstni dan imam petega {{0}}.", "answer": "maja", "distractor": "maj", "translation": "Ich habe am fünften Mai Geburtstag." },
+    { "id": "ch-januar", "type": "choice", "text": "Danes je prvi {{0}}.", "answer": "januar", "distractor": "januarja", "translation": "Heute ist der erste Januar." },
+    { "id": "ch-zanima", "type": "choice", "text": "Šport me ne {{0}}.", "answer": "zanima", "distractor": "zanimajo", "translation": "Sport interessiert mich nicht." },
+    { "id": "ch-muzeji", "type": "choice", "text": "Zanimajo me {{0}}.", "answer": "muzeji", "distractor": "muzej", "translation": "Mich interessieren Museen." },
+
+    { "id": "f-prosti-cas", "type": "flashcard", "vocabId": "v-prosti-cas" },
+    { "id": "f-rad-potujem", "type": "flashcard", "vocabId": "v-rad-potujem" },
+    { "id": "f-zanimajo", "type": "flashcard", "vocabId": "v-zanimajo" },
+    { "id": "f-ne-zanima", "type": "flashcard", "vocabId": "v-ne-zanima" },
+    { "id": "f-vsec-so", "type": "flashcard", "vocabId": "v-vsec-so" },
+    { "id": "f-hobi", "type": "flashcard", "vocabId": "v-hobi" },
+    { "id": "f-potovati", "type": "flashcard", "vocabId": "v-potovati" },
+    { "id": "f-zivalski-vrt", "type": "flashcard", "vocabId": "v-zivalski-vrt" },
+    { "id": "f-ob-ponedeljkih", "type": "flashcard", "vocabId": "v-ob-ponedeljkih" },
+    { "id": "f-meseci-1", "type": "flashcard", "vocabId": "v-meseci-1" },
+    { "id": "f-meseci-2", "type": "flashcard", "vocabId": "v-meseci-2" },
+    { "id": "f-meseci-3", "type": "flashcard", "vocabId": "v-meseci-3" },
+    { "id": "f-danes-je", "type": "flashcard", "vocabId": "v-danes-je" },
+    { "id": "f-datum", "type": "flashcard", "vocabId": "v-datum" },
+
+    {
+      "id": "d-hobiji",
+      "type": "dialog",
+      "title": "Ein Interview über Hobbys",
+      "speakers": ["Novinar", "Gospa Petek"],
+      "lines": [
+        { "speaker": "Novinar", "sl": "Gospa Petek, kaj radi delate v prostem času?", "de": "Frau Petek, was machen Sie gern in Ihrer Freizeit?" },
+        { "speaker": "Gospa Petek", "sl": "Veliko {{0}} na vrtu.", "answer": "delam", "distractor": "dela", "de": "Ich arbeite viel im Garten." },
+        { "speaker": "Novinar", "sl": "Vas zanima tudi šport?", "de": "Interessiert Sie auch Sport?" },
+        { "speaker": "Gospa Petek", "sl": "Ja, ob {{0}} igram tenis.", "answer": "sredah", "distractor": "sreda", "de": "Ja, mittwochs spiele ich Tennis." },
+        { "speaker": "Novinar", "sl": "Kam boste šli letos na počitnice?", "de": "Wohin fahren Sie dieses Jahr in den Urlaub?" },
+        { "speaker": "Gospa Petek", "sl": "Julija {{0}} šla na morje, v Piran.", "answer": "bom", "distractor": "bo", "de": "Im Juli fahre ich ans Meer, nach Piran." },
+        { "speaker": "Novinar", "sl": "Za koliko časa?", "de": "Für wie lange?" },
+        { "speaker": "Gospa Petek", "sl": "Od prvega do {{0}} julija.", "answer": "petnajstega", "distractor": "petnajst", "de": "Vom ersten bis zum fünfzehnten Juli." }
+      ]
+    }
+  ]
+}

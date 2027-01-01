@@ -1,0 +1,55 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-06-3",
+  "title": "Moja ulica (3/3) – Zu Besuch",
+  "level": "A1",
+  "description": "Besuch empfangen, Wohnung und Mitbewohner beschreiben – mit Adjektiven, Zweizahl und Mehrzahl.",
+  "vocabulary": [
+    { "id": "v-tukaj-sem-doma", "sl": "Tukaj sem doma.", "de": "Hier wohne ich." },
+    { "id": "v-izvoli-naprej", "sl": "Izvoli naprej.", "de": "Komm herein.", "note": "Sie-Form: Izvolite naprej." },
+    { "id": "v-stanovanje", "sl": "stanovanje", "de": "Wohnung" },
+    { "id": "v-obisk", "sl": "obisk, slika", "de": "Besuch, Bild" },
+    { "id": "v-sostanovalec", "sl": "sostanovalec, sostanovalka", "de": "Mitbewohner, Mitbewohnerin" },
+    { "id": "v-otrok", "sl": "otrok, brat, sestra", "de": "Kind, Bruder, Schwester" },
+    { "id": "v-velik", "sl": "velik, majhen", "de": "groß, klein" },
+    { "id": "v-dober", "sl": "dober, lep", "de": "gut, schön" },
+    { "id": "v-drugacen", "sl": "drugačen", "de": "anders" },
+    { "id": "v-simpaticen", "sl": "simpatičen, zanimiv", "de": "sympathisch, interessant" }
+  ],
+  "exercises": [
+    { "id": "ch-hise", "type": "choice", "text": "To so lepe {{0}}.", "answer": "hiše", "distractor": "hiši", "translation": "Das sind schöne Häuser." },
+    { "id": "ch-okna", "type": "choice", "text": "Stanovanje ima štiri velika {{0}}.", "answer": "okna", "distractor": "okni", "translation": "Die Wohnung hat vier große Fenster." },
+    { "id": "ch-majhno", "type": "choice", "text": "Imam {{0}} stanovanje.", "answer": "majhno", "distractor": "majhen", "translation": "Ich habe eine kleine Wohnung." },
+    { "id": "ch-sva", "type": "choice", "text": "Midva {{0}} sostanovalca.", "answer": "sva", "distractor": "sta", "translation": "Wir beide sind Mitbewohner." },
+    { "id": "ch-nista", "type": "choice", "text": "Brat in sestra {{0}} študenta.", "answer": "nista", "distractor": "niso", "translation": "Bruder und Schwester sind keine Studenten." },
+    { "id": "ch-izvoli", "type": "choice", "text": "Izvoli {{0}}!", "answer": "naprej", "distractor": "nazaj", "translation": "Komm herein!" },
+
+    { "id": "f-tukaj-sem-doma", "type": "flashcard", "vocabId": "v-tukaj-sem-doma" },
+    { "id": "f-izvoli-naprej", "type": "flashcard", "vocabId": "v-izvoli-naprej" },
+    { "id": "f-stanovanje", "type": "flashcard", "vocabId": "v-stanovanje" },
+    { "id": "f-obisk", "type": "flashcard", "vocabId": "v-obisk" },
+    { "id": "f-sostanovalec", "type": "flashcard", "vocabId": "v-sostanovalec" },
+    { "id": "f-otrok", "type": "flashcard", "vocabId": "v-otrok" },
+    { "id": "f-velik", "type": "flashcard", "vocabId": "v-velik" },
+    { "id": "f-dober", "type": "flashcard", "vocabId": "v-dober" },
+    { "id": "f-drugacen", "type": "flashcard", "vocabId": "v-drugacen" },
+    { "id": "f-simpaticen", "type": "flashcard", "vocabId": "v-simpaticen" },
+
+    {
+      "id": "d-obisk",
+      "type": "dialog",
+      "title": "Besuch in der WG",
+      "speakers": ["Luka", "Eva"],
+      "lines": [
+        { "speaker": "Luka", "sl": "Živjo, Eva! Izvoli {{0}}.", "answer": "naprej", "distractor": "nazaj", "de": "Hallo, Eva! Komm herein." },
+        { "speaker": "Eva", "sl": "Hvala. Vau, stanovanje je zelo veliko!", "de": "Danke. Wow, die Wohnung ist sehr groß!" },
+        { "speaker": "Luka", "sl": "Ja, in ima dve {{0}} sobi.", "answer": "veliki", "distractor": "velike", "de": "Ja, und sie hat zwei große Zimmer." },
+        { "speaker": "Eva", "sl": "Kdo je to na sliki?", "de": "Wer ist das auf dem Bild?" },
+        { "speaker": "Luka", "sl": "To {{0}} moja sostanovalca, Jure in Tim.", "answer": "sta", "distractor": "so", "de": "Das sind meine beiden Mitbewohner, Jure und Tim." },
+        { "speaker": "Eva", "sl": "Sta simpatična?", "de": "Sind die beiden nett?" },
+        { "speaker": "Luka", "sl": "Ja, zelo. In tukaj blizu je dobra {{0}}!", "answer": "slaščičarna", "distractor": "slaščičarne", "de": "Ja, sehr. Und hier in der Nähe ist eine gute Konditorei!" },
+        { "speaker": "Eva", "sl": "Super! Gremo?", "de": "Super! Gehen wir?" }
+      ]
+    }
+  ]
+}

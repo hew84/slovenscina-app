@@ -1,0 +1,63 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-09-2",
+  "title": "Družinski album (2/3) – Geburtstag & Glückwünsche",
+  "level": "A1",
+  "description": "Einladen, gratulieren und Feste feiern – mit den Pronomen „me“, „te“, „vas“.",
+  "vocabulary": [
+    { "id": "v-rojstni-dan", "sl": "rojstni dan", "de": "Geburtstag" },
+    { "id": "v-novo-leto", "sl": "novo leto, božič", "de": "Neujahr, Weihnachten" },
+    { "id": "v-pocitnice", "sl": "počitnice", "de": "Ferien" },
+    { "id": "v-darilo", "sl": "darilo, zabava", "de": "Geschenk, Party" },
+    { "id": "v-vabilo", "sl": "vabilo, čestitka", "de": "Einladung, Glückwunschkarte" },
+    { "id": "v-vse-najboljse", "sl": "Vse najboljše!", "de": "Alles Gute!" },
+    { "id": "v-srecno-novo-leto", "sl": "Srečno novo leto!", "de": "Frohes neues Jahr!" },
+    { "id": "v-vesel-bozic", "sl": "Vesel božič! – Vesele praznike!", "de": "Frohe Weihnachten! – Frohe Feiertage!" },
+    { "id": "v-iskrene-cestitke", "sl": "Iskrene čestitke! – Čestitam!", "de": "Herzlichen Glückwunsch! – Ich gratuliere!" },
+    { "id": "v-lep-pozdrav", "sl": "Lep pozdrav. – Lepo vas pozdravljam.", "de": "Viele Grüße. – Ich grüße Sie herzlich." },
+    { "id": "v-povabiti", "sl": "povabiti, povabim", "de": "einladen, ich lade ein" },
+    { "id": "v-praznovati", "sl": "praznovati, praznujem", "de": "feiern, ich feiere" },
+    { "id": "v-cestitati", "sl": "čestitati, čestitam", "de": "gratulieren, ich gratuliere" },
+    { "id": "v-priti", "sl": "priti, pridem", "de": "kommen, ich komme" },
+    { "id": "v-zaimki", "sl": "me, te, ga, jo, vas", "de": "mich, dich, ihn / es, sie, Sie / euch" },
+    { "id": "v-cigav", "sl": "Čigav je to?", "de": "Wem gehört das?" }
+  ],
+  "exercises": [
+    { "id": "ch-te", "type": "choice", "text": "Luka, {{0}} povabim na rojstni dan.", "answer": "te", "distractor": "me", "translation": "Luka, ich lade dich zum Geburtstag ein." },
+    { "id": "ch-vas", "type": "choice", "text": "Gospa Novak, lahko {{0}} povabim na kavo?", "answer": "vas", "distractor": "te", "translation": "Frau Novak, darf ich Sie auf einen Kaffee einladen?" },
+    { "id": "ch-moja", "type": "choice", "text": "Čigava je ta torta? – {{0}}.", "answer": "Moja", "distractor": "Moj", "translation": "Wem gehört diese Torte? – Mir." },
+    { "id": "ch-vse-najboljse", "type": "choice", "text": "Vse {{0}}!", "answer": "najboljše", "distractor": "najboljši", "translation": "Alles Gute!" },
+
+    { "id": "f-rojstni-dan", "type": "flashcard", "vocabId": "v-rojstni-dan" },
+    { "id": "f-novo-leto", "type": "flashcard", "vocabId": "v-novo-leto" },
+    { "id": "f-pocitnice", "type": "flashcard", "vocabId": "v-pocitnice" },
+    { "id": "f-darilo", "type": "flashcard", "vocabId": "v-darilo" },
+    { "id": "f-vabilo", "type": "flashcard", "vocabId": "v-vabilo" },
+    { "id": "f-vse-najboljse", "type": "flashcard", "vocabId": "v-vse-najboljse" },
+    { "id": "f-srecno-novo-leto", "type": "flashcard", "vocabId": "v-srecno-novo-leto" },
+    { "id": "f-vesel-bozic", "type": "flashcard", "vocabId": "v-vesel-bozic" },
+    { "id": "f-iskrene-cestitke", "type": "flashcard", "vocabId": "v-iskrene-cestitke" },
+    { "id": "f-lep-pozdrav", "type": "flashcard", "vocabId": "v-lep-pozdrav" },
+    { "id": "f-povabiti", "type": "flashcard", "vocabId": "v-povabiti" },
+    { "id": "f-praznovati", "type": "flashcard", "vocabId": "v-praznovati" },
+    { "id": "f-cestitati", "type": "flashcard", "vocabId": "v-cestitati" },
+    { "id": "f-priti", "type": "flashcard", "vocabId": "v-priti" },
+    { "id": "f-zaimki", "type": "flashcard", "vocabId": "v-zaimki" },
+    { "id": "f-cigav", "type": "flashcard", "vocabId": "v-cigav" },
+
+    {
+      "id": "d-rojstni-dan",
+      "type": "dialog",
+      "title": "Einladung zum Geburtstag",
+      "speakers": ["Sara", "Tim"],
+      "lines": [
+        { "speaker": "Sara", "sl": "Tim, v soboto praznujem rojstni dan. {{0}} te na zabavo!", "answer": "Vabim", "distractor": "Vabiš", "de": "Tim, am Samstag feiere ich Geburtstag. Ich lade dich zur Party ein!" },
+        { "speaker": "Tim", "sl": "Super, hvala! Ob kateri uri?", "de": "Super, danke! Um wie viel Uhr?" },
+        { "speaker": "Sara", "sl": "Ob osmih. Pridejo tudi Maja, Luka in moj {{0}}.", "answer": "brat", "distractor": "brata", "de": "Um acht. Maja, Luka und mein Bruder kommen auch." },
+        { "speaker": "Tim", "sl": "Kaj si želiš za darilo?", "de": "Was wünschst du dir als Geschenk?" },
+        { "speaker": "Sara", "sl": "Nič, samo pridi! In prinesi dobro {{0}}.", "answer": "glasbo", "distractor": "glasba", "de": "Nichts, komm einfach! Und bring gute Musik mit." },
+        { "speaker": "Tim", "sl": "Velja. Se vidiva v soboto!", "de": "Abgemacht. Bis Samstag!" }
+      ]
+    }
+  ]
+}

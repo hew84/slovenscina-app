@@ -1,0 +1,60 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-08-2",
+  "title": "Danes je moj dan (2/3) – Gewohnheiten",
+  "level": "A1",
+  "description": "Wie oft und wie regelmäßig: immer, manchmal, nie, zweimal pro Woche.",
+  "vocabulary": [
+    { "id": "v-vedno", "sl": "vedno, pogosto", "de": "immer, oft" },
+    { "id": "v-vcasih", "sl": "ponavadi, včasih, nikoli", "de": "normalerweise, manchmal, nie" },
+    { "id": "v-vsak-dan", "sl": "vsak dan, vsak teden, vsako leto", "de": "jeden Tag, jede Woche, jedes Jahr" },
+    { "id": "v-enkrat", "sl": "enkrat na dan, dvakrat na teden", "de": "einmal am Tag, zweimal pro Woche" },
+    { "id": "v-dan-teden", "sl": "dan, teden", "de": "Tag, Woche" },
+    { "id": "v-mesec-leto", "sl": "mesec, leto", "de": "Monat, Jahr" },
+    { "id": "v-gledati", "sl": "gledati, gledam", "de": "ansehen, ich sehe an", "note": "gledati televizijo – fernsehen" },
+    { "id": "v-igrati", "sl": "igrati (se), igram (se)", "de": "spielen, ich spiele" },
+    { "id": "v-telefonirati", "sl": "telefonirati, telefoniram", "de": "telefonieren, ich telefoniere" },
+    { "id": "v-pogovarjati-se", "sl": "pogovarjati se, pogovarjam se", "de": "sich unterhalten, ich unterhalte mich" },
+    { "id": "v-iskati", "sl": "iskati, iščem", "de": "suchen, ich suche" },
+    { "id": "v-dati", "sl": "dati, dam", "de": "geben, ich gebe" },
+    { "id": "v-hoditi", "sl": "hoditi, hodim", "de": "(regelmäßig) gehen", "note": "Hodim na tečaj. – Ich gehe (regelmäßig) zum Kurs." },
+    { "id": "v-grem-na", "sl": "Grem na tečaj, na kosilo.", "de": "Ich gehe zum Kurs, zum Mittagessen." }
+  ],
+  "exercises": [
+    { "id": "ch-vsak", "type": "choice", "text": "Zajtrk jem {{0}} dan.", "answer": "vsak", "distractor": "vsako", "translation": "Ich frühstücke jeden Tag." },
+    { "id": "ch-teden", "type": "choice", "text": "Delam dvakrat na {{0}}.", "answer": "teden", "distractor": "tedna", "translation": "Ich arbeite zweimal pro Woche." },
+    { "id": "ch-igrajo", "type": "choice", "text": "Otroci se {{0}}.", "answer": "igrajo", "distractor": "igrate", "translation": "Die Kinder spielen." },
+    { "id": "ch-za-kavo", "type": "choice", "text": "Imam čas za {{0}}.", "answer": "kavo", "distractor": "kava", "translation": "Ich habe Zeit für einen Kaffee." },
+
+    { "id": "f-vedno", "type": "flashcard", "vocabId": "v-vedno" },
+    { "id": "f-vcasih", "type": "flashcard", "vocabId": "v-vcasih" },
+    { "id": "f-vsak-dan", "type": "flashcard", "vocabId": "v-vsak-dan" },
+    { "id": "f-enkrat", "type": "flashcard", "vocabId": "v-enkrat" },
+    { "id": "f-dan-teden", "type": "flashcard", "vocabId": "v-dan-teden" },
+    { "id": "f-mesec-leto", "type": "flashcard", "vocabId": "v-mesec-leto" },
+    { "id": "f-gledati", "type": "flashcard", "vocabId": "v-gledati" },
+    { "id": "f-igrati", "type": "flashcard", "vocabId": "v-igrati" },
+    { "id": "f-telefonirati", "type": "flashcard", "vocabId": "v-telefonirati" },
+    { "id": "f-pogovarjati-se", "type": "flashcard", "vocabId": "v-pogovarjati-se" },
+    { "id": "f-iskati", "type": "flashcard", "vocabId": "v-iskati" },
+    { "id": "f-dati", "type": "flashcard", "vocabId": "v-dati" },
+    { "id": "f-hoditi", "type": "flashcard", "vocabId": "v-hoditi" },
+    { "id": "f-grem-na", "type": "flashcard", "vocabId": "v-grem-na" },
+
+    {
+      "id": "d-anketa",
+      "type": "dialog",
+      "title": "Eine Umfrage",
+      "speakers": ["Novinarka", "Gospa Kos"],
+      "lines": [
+        { "speaker": "Novinarka", "sl": "Dober dan. Kako pogosto pijete kavo?", "de": "Guten Tag. Wie oft trinken Sie Kaffee?" },
+        { "speaker": "Gospa Kos", "sl": "Vsak dan, {{0}} na dan.", "answer": "dvakrat", "distractor": "dva", "de": "Jeden Tag, zweimal am Tag." },
+        { "speaker": "Novinarka", "sl": "In kdaj vstanete?", "de": "Und wann stehen Sie auf?" },
+        { "speaker": "Gospa Kos", "sl": "Med tednom zelo {{0}}, ob šestih.", "answer": "zgodaj", "distractor": "pozno", "de": "Unter der Woche sehr früh, um sechs." },
+        { "speaker": "Novinarka", "sl": "Gledate zvečer televizijo?", "de": "Sehen Sie abends fern?" },
+        { "speaker": "Gospa Kos", "sl": "{{0}}. Raje berem knjigo.", "answer": "Nikoli", "distractor": "Vedno", "de": "Nie. Ich lese lieber ein Buch." },
+        { "speaker": "Novinarka", "sl": "Hvala za pogovor!", "de": "Danke für das Gespräch!" }
+      ]
+    }
+  ]
+}

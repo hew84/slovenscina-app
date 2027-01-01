@@ -1,0 +1,56 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-11-3",
+  "title": "Tukaj sem doma (3/3) – Probleme & Alltag",
+  "level": "A1",
+  "description": "Etwas ist kaputt oder verloren, um Hilfe bitten – mit Genitiv und verneinten Pronomen.",
+  "vocabulary": [
+    { "id": "v-kljuc", "sl": "ključ", "de": "Schlüssel" },
+    { "id": "v-pralni-stroj", "sl": "pralni stroj, pomivalni stroj", "de": "Waschmaschine, Spülmaschine" },
+    { "id": "v-cisto", "sl": "čisto, umazano", "de": "sauber, schmutzig" },
+    { "id": "v-opremiti", "sl": "opremiti, opremim", "de": "einrichten, ich richte ein" },
+    { "id": "v-cistiti", "sl": "čistiti, čistim", "de": "putzen, ich putze" },
+    { "id": "v-ne-maram", "sl": "Ne maram mačk.", "de": "Ich mag keine Katzen." },
+    { "id": "v-presenecenje", "sl": "Kakšno prijetno presenečenje!", "de": "Was für eine schöne Überraschung!" },
+    { "id": "v-pokvaril", "sl": "Pralni stroj se je pokvaril.", "de": "Die Waschmaschine ist kaputtgegangen." },
+    { "id": "v-ne-dela", "sl": "Dvigalo ne dela.", "de": "Der Aufzug funktioniert nicht." },
+    { "id": "v-izgubil", "sl": "Izgubil sem ključ.", "de": "Ich habe den Schlüssel verloren.", "note": "Als Frau: Izgubila sem ključ." },
+    { "id": "v-vam-lahko-pomagam", "sl": "Vam lahko pomagam?", "de": "Kann ich Ihnen helfen?" }
+  ],
+  "exercises": [
+    { "id": "ch-punce", "type": "choice", "text": "Moj brat nima {{0}}.", "answer": "punce", "distractor": "punca", "translation": "Mein Bruder hat keine Freundin." },
+    { "id": "ch-te", "type": "choice", "text": "Ne vidim {{0}}. Kje si?", "answer": "te", "distractor": "me", "translation": "Ich sehe dich nicht. Wo bist du?" },
+    { "id": "ch-ga", "type": "choice", "text": "Ključ? Ne, nisem {{0}} izgubil.", "answer": "ga", "distractor": "je", "translation": "Den Schlüssel? Nein, den habe ich nicht verloren." },
+    { "id": "ch-je", "type": "choice", "text": "Ana? Danes {{0}} nisem videl.", "answer": "je", "distractor": "jo", "translation": "Ana? Die habe ich heute nicht gesehen." },
+    { "id": "ch-maram", "type": "choice", "text": "Rad imam pse, mačk pa ne {{0}}.", "answer": "maram", "distractor": "maraš", "translation": "Ich mag Hunde, aber Katzen mag ich nicht." },
+    { "id": "ch-pokvaril", "type": "choice", "text": "Štedilnik se je {{0}}.", "answer": "pokvaril", "distractor": "pokvarila", "translation": "Der Herd ist kaputtgegangen." },
+
+    { "id": "f-kljuc", "type": "flashcard", "vocabId": "v-kljuc" },
+    { "id": "f-pralni-stroj", "type": "flashcard", "vocabId": "v-pralni-stroj" },
+    { "id": "f-cisto", "type": "flashcard", "vocabId": "v-cisto" },
+    { "id": "f-opremiti", "type": "flashcard", "vocabId": "v-opremiti" },
+    { "id": "f-cistiti", "type": "flashcard", "vocabId": "v-cistiti" },
+    { "id": "f-ne-maram", "type": "flashcard", "vocabId": "v-ne-maram" },
+    { "id": "f-presenecenje", "type": "flashcard", "vocabId": "v-presenecenje" },
+    { "id": "f-pokvaril", "type": "flashcard", "vocabId": "v-pokvaril" },
+    { "id": "f-ne-dela", "type": "flashcard", "vocabId": "v-ne-dela" },
+    { "id": "f-izgubil", "type": "flashcard", "vocabId": "v-izgubil" },
+    { "id": "f-vam-lahko-pomagam", "type": "flashcard", "vocabId": "v-vam-lahko-pomagam" },
+
+    {
+      "id": "d-problem",
+      "type": "dialog",
+      "title": "Ein Problem in der Wohnung",
+      "speakers": ["Gospod Kralj", "Lastnik"],
+      "lines": [
+        { "speaker": "Gospod Kralj", "sl": "Dober dan. Imam problem: hladilnik ne {{0}}.", "answer": "dela", "distractor": "delam", "de": "Guten Tag. Ich habe ein Problem: Der Kühlschrank funktioniert nicht." },
+        { "speaker": "Lastnik", "sl": "Joj. Ga lahko pogledam jutri dopoldne?", "de": "Oje. Kann ich ihn mir morgen Vormittag ansehen?" },
+        { "speaker": "Gospod Kralj", "sl": "Jutri dopoldne nisem {{0}}.", "answer": "doma", "distractor": "dom", "de": "Morgen Vormittag bin ich nicht zu Hause." },
+        { "speaker": "Lastnik", "sl": "Potem pa popoldne, ob štirih?", "de": "Dann am Nachmittag, um vier?" },
+        { "speaker": "Gospod Kralj", "sl": "V redu. In še nekaj: v kopalnici ni {{0}}.", "answer": "luči", "distractor": "luč", "de": "In Ordnung. Und noch etwas: Im Bad gibt es kein Licht." },
+        { "speaker": "Lastnik", "sl": "Prinesem novo žarnico.", "de": "Ich bringe eine neue Glühbirne." },
+        { "speaker": "Gospod Kralj", "sl": "Najlepša hvala!", "de": "Vielen herzlichen Dank!" }
+      ]
+    }
+  ]
+}

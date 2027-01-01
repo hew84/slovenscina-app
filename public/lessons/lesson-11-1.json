@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-11-1",
+  "title": "Tukaj sem doma (1/3) – Zimmer & Möbel",
+  "level": "A1",
+  "description": "Räume, Möbel und Geräte, sagen, was wo steht – mit „brez“ + Genitiv.",
+  "vocabulary": [
+    { "id": "v-soba", "sl": "soba, garsonjera", "de": "Zimmer, Einzimmerwohnung" },
+    { "id": "v-hisa-blok", "sl": "hiša, blok", "de": "Haus, Wohnblock" },
+    { "id": "v-dom", "sl": "dom, doma", "de": "Zuhause, zu Hause" },
+    { "id": "v-kuhinja", "sl": "kuhinja, kopalnica", "de": "Küche, Bad" },
+    { "id": "v-spalnica", "sl": "spalnica, dnevna soba", "de": "Schlafzimmer, Wohnzimmer" },
+    { "id": "v-predsoba", "sl": "predsoba, jedilnica", "de": "Flur, Esszimmer" },
+    { "id": "v-balkon", "sl": "balkon, terasa, garaža", "de": "Balkon, Terrasse, Garage" },
+    { "id": "v-nadstropje", "sl": "nadstropje, pritličje", "de": "Stockwerk, Erdgeschoss", "note": "v prvem nadstropju – im ersten Stock" },
+    { "id": "v-postelja", "sl": "postelja, omara", "de": "Bett, Schrank" },
+    { "id": "v-kavc", "sl": "kavč, fotelj", "de": "Sofa, Sessel" },
+    { "id": "v-polica", "sl": "polica, luč", "de": "Regal, Lampe / Licht" },
+    { "id": "v-televizija", "sl": "radio, televizija", "de": "Radio, Fernseher" },
+    { "id": "v-stedilnik", "sl": "štedilnik, hladilnik", "de": "Herd, Kühlschrank" },
+    { "id": "v-svetlo", "sl": "svetlo, temno", "de": "hell, dunkel" },
+    { "id": "v-udobno", "sl": "udobno, neudobno", "de": "bequem, unbequem" },
+    { "id": "v-udoben", "sl": "Ta kavč je zelo udoben.", "de": "Dieses Sofa ist sehr bequem." },
+    { "id": "v-na-sredini", "sl": "Na sredini je miza.", "de": "In der Mitte steht ein Tisch." },
+    { "id": "v-na-levi", "sl": "Na levi je omara, na desni okno.", "de": "Links ist der Schrank, rechts das Fenster." },
+    { "id": "v-brez", "sl": "brez interneta, brez prijatelja", "de": "ohne Internet, ohne Freund", "note": "brez + Genitiv" }
+  ],
+  "exercises": [
+    { "id": "ch-svetla", "type": "choice", "text": "Kuhinja je zelo {{0}}.", "answer": "svetla", "distractor": "svetlo", "translation": "Die Küche ist sehr hell." },
+    { "id": "ch-nadstropju", "type": "choice", "text": "Stanovanje je v drugem {{0}}.", "answer": "nadstropju", "distractor": "nadstropje", "translation": "Die Wohnung ist im zweiten Stock." },
+    { "id": "ch-hladilnika", "type": "choice", "text": "Kuhinja je brez {{0}}.", "answer": "hladilnika", "distractor": "hladilnik", "translation": "Die Küche hat keinen Kühlschrank." },
+    { "id": "ch-sestre", "type": "choice", "text": "Na zabavo grem brez {{0}}.", "answer": "sestre", "distractor": "sestra", "translation": "Ich gehe ohne meine Schwester zur Party." },
+
+    { "id": "f-soba", "type": "flashcard", "vocabId": "v-soba" },
+    { "id": "f-hisa-blok", "type": "flashcard", "vocabId": "v-hisa-blok" },
+    { "id": "f-dom", "type": "flashcard", "vocabId": "v-dom" },
+    { "id": "f-kuhinja", "type": "flashcard", "vocabId": "v-kuhinja" },
+    { "id": "f-spalnica", "type": "flashcard", "vocabId": "v-spalnica" },
+    { "id": "f-predsoba", "type": "flashcard", "vocabId": "v-predsoba" },
+    { "id": "f-balkon", "type": "flashcard", "vocabId": "v-balkon" },
+    { "id": "f-nadstropje", "type": "flashcard", "vocabId": "v-nadstropje" },
+    { "id": "f-postelja", "type": "flashcard", "vocabId": "v-postelja" },
+    { "id": "f-kavc", "type": "flashcard", "vocabId": "v-kavc" },
+    { "id": "f-polica", "type": "flashcard", "vocabId": "v-polica" },
+    { "id": "f-televizija", "type": "flashcard", "vocabId": "v-televizija" },
+    { "id": "f-stedilnik", "type": "flashcard", "vocabId": "v-stedilnik" },
+    { "id": "f-svetlo", "type": "flashcard", "vocabId": "v-svetlo" },
+    { "id": "f-udobno", "type": "flashcard", "vocabId": "v-udobno" },
+    { "id": "f-udoben", "type": "flashcard", "vocabId": "v-udoben" },
+    { "id": "f-na-sredini", "type": "flashcard", "vocabId": "v-na-sredini" },
+    { "id": "f-na-levi", "type": "flashcard", "vocabId": "v-na-levi" },
+    { "id": "f-brez", "type": "flashcard", "vocabId": "v-brez" },
+
+    {
+      "id": "d-soba",
+      "type": "dialog",
+      "title": "Das neue Zimmer",
+      "speakers": ["Eva", "Maja"],
+      "lines": [
+        { "speaker": "Eva", "sl": "Kakšna je tvoja nova soba?", "de": "Wie ist dein neues Zimmer?" },
+        { "speaker": "Maja", "sl": "Majhna, ampak zelo {{0}}.", "answer": "svetla", "distractor": "svetlo", "de": "Klein, aber sehr hell." },
+        { "speaker": "Eva", "sl": "Kaj imaš v sobi?", "de": "Was hast du im Zimmer?" },
+        { "speaker": "Maja", "sl": "Na levi je postelja, na desni {{0}}.", "answer": "omara", "distractor": "omaro", "de": "Links steht das Bett, rechts der Schrank." },
+        { "speaker": "Eva", "sl": "In pisalna miza?", "de": "Und ein Schreibtisch?" },
+        { "speaker": "Maja", "sl": "Ta je na sredini. Ampak zdaj sem brez {{0}}. Grozno!", "answer": "interneta", "distractor": "internet", "de": "Der steht in der Mitte. Aber gerade bin ich ohne Internet. Schrecklich!" },
+        { "speaker": "Eva", "sl": "Joj! Potem pridi k meni na kavo.", "de": "Oje! Dann komm zu mir auf einen Kaffee." }
+      ]
+    }
+  ]
+}

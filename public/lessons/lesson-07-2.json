@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-07-2",
+  "title": "Mmm … kava! (2/3) – Einladen & Essen gehen",
+  "level": "A1",
+  "description": "Jemanden einladen, zusagen und absagen, Speisen und Mahlzeiten.",
+  "vocabulary": [
+    { "id": "v-gres-na-kavo", "sl": "A greš na kavo?", "de": "Gehst du mit auf einen Kaffee?" },
+    { "id": "v-z-veseljem", "sl": "Ja, z veseljem.", "de": "Ja, gerne." },
+    { "id": "v-zal-ne", "sl": "Žal ne, imam sestanek.", "de": "Leider nicht, ich habe eine Besprechung." },
+    { "id": "v-rad-imam", "sl": "Rad imam kavo.", "de": "Ich mag Kaffee.", "note": "Als Frau: Rada imam kavo." },
+    { "id": "v-lacen", "sl": "Lačen sem. – Žejen sem.", "de": "Ich habe Hunger. – Ich habe Durst.", "note": "Als Frau: Lačna sem. – Žejna sem." },
+    { "id": "v-krof", "sl": "krof, rogljiček", "de": "Krapfen, Hörnchen" },
+    { "id": "v-sendvic", "sl": "sendvič, pica, burek", "de": "Sandwich, Pizza, Burek" },
+    { "id": "v-zrezek", "sl": "zrezek, riba, solata", "de": "Schnitzel, Fisch, Salat" },
+    { "id": "v-juha", "sl": "juha", "de": "Suppe" },
+    { "id": "v-obroki", "sl": "zajtrk, kosilo, večerja", "de": "Frühstück, Mittagessen, Abendessen" },
+    { "id": "v-jedilni-list", "sl": "jedilni list, cenik", "de": "Speisekarte, Preisliste" },
+    { "id": "v-hod", "sl": "predjed, glavna jed, sladica", "de": "Vorspeise, Hauptgericht, Nachspeise" },
+    { "id": "v-gost", "sl": "gost, gostja", "de": "Gast (Mann), Gast (Frau)" },
+    { "id": "v-jesti", "sl": "jesti, jem", "de": "essen, ich esse" },
+    { "id": "v-iti", "sl": "iti, grem", "de": "gehen, ich gehe" },
+    { "id": "v-dober-slab", "sl": "dober, slab, odličen", "de": "gut, schlecht, ausgezeichnet" },
+    { "id": "v-okusen", "sl": "okusen", "de": "lecker" },
+    { "id": "v-poceni", "sl": "poceni, drag", "de": "billig, teuer" }
+  ],
+  "exercises": [
+    { "id": "ch-greva", "type": "choice", "text": "Midva {{0}} na kavo.", "answer": "greva", "distractor": "gremo", "translation": "Wir beide gehen auf einen Kaffee." },
+    { "id": "ch-zal-ne", "type": "choice", "text": "A greš na kavo? – Žal {{0}}, imam sestanek.", "answer": "ne", "distractor": "ja", "translation": "Gehst du mit auf einen Kaffee? – Leider nicht, ich habe eine Besprechung." },
+    { "id": "ch-jes", "type": "choice", "text": "Kaj {{0}} za kosilo?", "answer": "ješ", "distractor": "je", "translation": "Was isst du zum Mittagessen?" },
+    { "id": "ch-lacna", "type": "choice", "text": "Ana je {{0}}.", "answer": "lačna", "distractor": "lačen", "translation": "Ana hat Hunger." },
+    { "id": "ch-cokolado", "type": "choice", "text": "Rada imam {{0}}.", "answer": "čokolado", "distractor": "čokolada", "translation": "Ich mag Schokolade." },
+    { "id": "ch-rad-imam", "type": "choice", "text": "Rad {{0}} pivo.", "answer": "imam", "distractor": "ima", "translation": "Ich mag Bier." },
+
+    { "id": "f-gres-na-kavo", "type": "flashcard", "vocabId": "v-gres-na-kavo" },
+    { "id": "f-z-veseljem", "type": "flashcard", "vocabId": "v-z-veseljem" },
+    { "id": "f-zal-ne", "type": "flashcard", "vocabId": "v-zal-ne" },
+    { "id": "f-rad-imam", "type": "flashcard", "vocabId": "v-rad-imam" },
+    { "id": "f-lacen", "type": "flashcard", "vocabId": "v-lacen" },
+    { "id": "f-krof", "type": "flashcard", "vocabId": "v-krof" },
+    { "id": "f-sendvic", "type": "flashcard", "vocabId": "v-sendvic" },
+    { "id": "f-zrezek", "type": "flashcard", "vocabId": "v-zrezek" },
+    { "id": "f-juha", "type": "flashcard", "vocabId": "v-juha" },
+    { "id": "f-obroki", "type": "flashcard", "vocabId": "v-obroki" },
+    { "id": "f-jedilni-list", "type": "flashcard", "vocabId": "v-jedilni-list" },
+    { "id": "f-hod", "type": "flashcard", "vocabId": "v-hod" },
+    { "id": "f-gost", "type": "flashcard", "vocabId": "v-gost" },
+    { "id": "f-jesti", "type": "flashcard", "vocabId": "v-jesti" },
+    { "id": "f-iti", "type": "flashcard", "vocabId": "v-iti" },
+    { "id": "f-dober-slab", "type": "flashcard", "vocabId": "v-dober-slab" },
+    { "id": "f-okusen", "type": "flashcard", "vocabId": "v-okusen" },
+    { "id": "f-poceni", "type": "flashcard", "vocabId": "v-poceni" },
+
+    {
+      "id": "d-povabilo",
+      "type": "dialog",
+      "title": "Eine Einladung",
+      "speakers": ["Jan", "Tina"],
+      "lines": [
+        { "speaker": "Jan", "sl": "Tina, greva na pijačo?", "de": "Tina, gehen wir etwas trinken?" },
+        { "speaker": "Tina", "sl": "Zdaj žal ne, imam izpit. Gremo zvečer na {{0}}?", "answer": "pico", "distractor": "pica", "de": "Jetzt leider nicht, ich habe eine Prüfung. Gehen wir am Abend Pizza essen?" },
+        { "speaker": "Jan", "sl": "Ja, z veseljem! Kje?", "de": "Ja, gerne! Wo?" },
+        { "speaker": "Tina", "sl": "V piceriji Napoli. Tam je pica zelo {{0}}.", "answer": "dobra", "distractor": "dober", "de": "In der Pizzeria Napoli. Dort ist die Pizza sehr gut." },
+        { "speaker": "Jan", "sl": "In poceni?", "de": "Und billig?" },
+        { "speaker": "Tina", "sl": "Ja, ni {{0}}.", "answer": "draga", "distractor": "drag", "de": "Ja, sie ist nicht teuer." },
+        { "speaker": "Jan", "sl": "Odlično. Se vidiva zvečer!", "de": "Ausgezeichnet. Bis heute Abend!" }
+      ]
+    }
+  ]
+}

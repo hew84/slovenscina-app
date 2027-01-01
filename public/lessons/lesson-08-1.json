@@ -1,0 +1,70 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-08-1",
+  "title": "Danes je moj dan (1/3) – Uhrzeit & Morgen",
+  "level": "A1",
+  "description": "Uhrzeit, Tageszeiten und der Ablauf am Morgen.",
+  "vocabulary": [
+    { "id": "v-koliko-je-ura", "sl": "Koliko je ura?", "de": "Wie spät ist es?" },
+    { "id": "v-ura-je", "sl": "Ura je sedem.", "de": "Es ist sieben Uhr." },
+    { "id": "v-ob-sedmih", "sl": "ob sedmih, ob osmih", "de": "um sieben, um acht" },
+    { "id": "v-ob-enih", "sl": "ob enih, ob dveh, ob treh", "de": "um eins, um zwei, um drei" },
+    { "id": "v-zjutraj", "sl": "zjutraj, dopoldne", "de": "morgens, vormittags" },
+    { "id": "v-popoldne", "sl": "popoldne, zvečer", "de": "nachmittags, abends" },
+    { "id": "v-ponoci", "sl": "ponoči, podnevi", "de": "nachts, tagsüber" },
+    { "id": "v-zgodaj", "sl": "zgodaj, pozno", "de": "früh, spät" },
+    { "id": "v-zdaj", "sl": "zdaj, potem, danes", "de": "jetzt, dann, heute" },
+    { "id": "v-vstati", "sl": "vstati, vstanem", "de": "aufstehen, ich stehe auf" },
+    { "id": "v-spati", "sl": "spati, spim", "de": "schlafen, ich schlafe" },
+    { "id": "v-umiti-se", "sl": "umiti se, umijem se", "de": "sich waschen, ich wasche mich" },
+    { "id": "v-tusirati-se", "sl": "tuširati se, tuširam se", "de": "duschen, ich dusche" },
+    { "id": "v-obleci-se", "sl": "obleči se, oblečem se", "de": "sich anziehen, ich ziehe mich an" },
+    { "id": "v-pripraviti", "sl": "pripraviti, pripravim", "de": "vorbereiten, ich bereite vor", "note": "pripraviti se – sich fertig machen" },
+    { "id": "v-grem-v", "sl": "Grem v službo, v šolo.", "de": "Ich gehe zur Arbeit, in die Schule." },
+    { "id": "v-zaspan", "sl": "zaspan, utrujen", "de": "verschlafen, müde" },
+    { "id": "v-dezuje", "sl": "Dežuje. – Sneži.", "de": "Es regnet. – Es schneit." }
+  ],
+  "exercises": [
+    { "id": "ch-ura-je", "type": "choice", "text": "Koliko je ura? – Ura je {{0}}.", "answer": "osem", "distractor": "osmih", "translation": "Wie spät ist es? – Es ist acht Uhr." },
+    { "id": "ch-ob-sedmih", "type": "choice", "text": "Vstanem ob {{0}}.", "answer": "sedmih", "distractor": "sedem", "translation": "Ich stehe um sieben auf." },
+    { "id": "ch-tusiram", "type": "choice", "text": "Zjutraj se {{0}}.", "answer": "tuširam", "distractor": "tuširaš", "translation": "Morgens dusche ich." },
+    { "id": "ch-dobro-vecerjo", "type": "choice", "text": "Pripravim {{0}} večerjo.", "answer": "dobro", "distractor": "dobra", "translation": "Ich mache ein gutes Abendessen." },
+    { "id": "ch-sluzbo", "type": "choice", "text": "Grem v {{0}}.", "answer": "službo", "distractor": "služba", "translation": "Ich gehe zur Arbeit." },
+    { "id": "ch-dezuje", "type": "choice", "text": "Danes {{0}}.", "answer": "dežuje", "distractor": "dež", "translation": "Heute regnet es." },
+
+    { "id": "f-koliko-je-ura", "type": "flashcard", "vocabId": "v-koliko-je-ura" },
+    { "id": "f-ura-je", "type": "flashcard", "vocabId": "v-ura-je" },
+    { "id": "f-ob-sedmih", "type": "flashcard", "vocabId": "v-ob-sedmih" },
+    { "id": "f-ob-enih", "type": "flashcard", "vocabId": "v-ob-enih" },
+    { "id": "f-zjutraj", "type": "flashcard", "vocabId": "v-zjutraj" },
+    { "id": "f-popoldne", "type": "flashcard", "vocabId": "v-popoldne" },
+    { "id": "f-ponoci", "type": "flashcard", "vocabId": "v-ponoci" },
+    { "id": "f-zgodaj", "type": "flashcard", "vocabId": "v-zgodaj" },
+    { "id": "f-zdaj", "type": "flashcard", "vocabId": "v-zdaj" },
+    { "id": "f-vstati", "type": "flashcard", "vocabId": "v-vstati" },
+    { "id": "f-spati", "type": "flashcard", "vocabId": "v-spati" },
+    { "id": "f-umiti-se", "type": "flashcard", "vocabId": "v-umiti-se" },
+    { "id": "f-tusirati-se", "type": "flashcard", "vocabId": "v-tusirati-se" },
+    { "id": "f-obleci-se", "type": "flashcard", "vocabId": "v-obleci-se" },
+    { "id": "f-pripraviti", "type": "flashcard", "vocabId": "v-pripraviti" },
+    { "id": "f-grem-v", "type": "flashcard", "vocabId": "v-grem-v" },
+    { "id": "f-zaspan", "type": "flashcard", "vocabId": "v-zaspan" },
+    { "id": "f-dezuje", "type": "flashcard", "vocabId": "v-dezuje" },
+
+    {
+      "id": "d-jutro",
+      "type": "dialog",
+      "title": "Ein hektischer Morgen",
+      "speakers": ["Mama", "Luka"],
+      "lines": [
+        { "speaker": "Mama", "sl": "Luka, vstani! Ura je že sedem.", "de": "Luka, steh auf! Es ist schon sieben Uhr." },
+        { "speaker": "Luka", "sl": "Joj, tako sem {{0}}.", "answer": "zaspan", "distractor": "zaspana", "de": "Oje, ich bin so verschlafen." },
+        { "speaker": "Mama", "sl": "Hitro se umij in se obleci.", "de": "Wasch dich schnell und zieh dich an." },
+        { "speaker": "Luka", "sl": "Kaj pa zajtrk?", "de": "Und das Frühstück?" },
+        { "speaker": "Mama", "sl": "Zajtrk je na mizi. Danes {{0}}, vzemi dežnik.", "answer": "dežuje", "distractor": "sneži", "de": "Das Frühstück steht auf dem Tisch. Heute regnet es, nimm einen Regenschirm." },
+        { "speaker": "Luka", "sl": "Kdaj gre avtobus?", "de": "Wann fährt der Bus?" },
+        { "speaker": "Mama", "sl": "Ob {{0}}. Pohiti!", "answer": "osmih", "distractor": "osem", "de": "Um acht. Beeil dich!" }
+      ]
+    }
+  ]
+}

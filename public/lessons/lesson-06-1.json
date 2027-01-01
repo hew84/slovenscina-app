@@ -1,0 +1,68 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-06-1",
+  "title": "Moja ulica (1/3) – Nach dem Weg fragen",
+  "level": "A1",
+  "description": "Wege erfragen und beschreiben, Richtungen und wichtige Ziele.",
+  "vocabulary": [
+    { "id": "v-kje-je", "sl": "Oprostite, kje je …?", "de": "Entschuldigung, wo ist …?" },
+    { "id": "v-greste-naravnost", "sl": "Greste naravnost in levo.", "de": "Sie gehen geradeaus und dann links." },
+    { "id": "v-nisem-od-tukaj", "sl": "Nisem od tukaj.", "de": "Ich bin nicht von hier." },
+    { "id": "v-najlepsa-hvala", "sl": "Najlepša hvala.", "de": "Vielen herzlichen Dank." },
+    { "id": "v-ni-za-kaj", "sl": "Ni za kaj.", "de": "Keine Ursache." },
+    { "id": "v-naprej-nazaj", "sl": "naprej, nazaj", "de": "nach vorne, zurück" },
+    { "id": "v-naravnost", "sl": "naravnost", "de": "geradeaus" },
+    { "id": "v-levo-desno", "sl": "levo, desno", "de": "links, rechts" },
+    { "id": "v-blizu-dalec", "sl": "blizu, daleč", "de": "nah, weit weg" },
+    { "id": "v-tukaj-tam", "sl": "tukaj, tam", "de": "hier, dort" },
+    { "id": "v-ulica", "sl": "ulica, cesta", "de": "Straße", "note": "cesta ist meist eine größere Straße." },
+    { "id": "v-krizisce", "sl": "križišče, semafor", "de": "Kreuzung, Ampel" },
+    { "id": "v-zelezniska-postaja", "sl": "železniška postaja", "de": "Bahnhof" },
+    { "id": "v-posta", "sl": "pošta", "de": "Post" },
+    { "id": "v-banka", "sl": "banka, bankomat", "de": "Bank, Geldautomat" },
+    { "id": "v-parkirisce", "sl": "parkirišče", "de": "Parkplatz" },
+    { "id": "v-parkirati", "sl": "parkirati, parkiram", "de": "parken, ich parke" }
+  ],
+  "exercises": [
+    { "id": "ch-posta", "type": "choice", "text": "Oprostite, kje je {{0}}?", "answer": "pošta", "distractor": "pošti", "translation": "Entschuldigung, wo ist die Post?" },
+    { "id": "ch-oprostite", "type": "choice", "text": "{{0}}, kje je železniška postaja?", "answer": "Oprostite", "distractor": "Oprosti", "translation": "Entschuldigen Sie, wo ist der Bahnhof?" },
+    { "id": "ch-blizu", "type": "choice", "text": "Banka je {{0}}, samo sto metrov.", "answer": "blizu", "distractor": "daleč", "translation": "Die Bank ist in der Nähe, nur hundert Meter." },
+    { "id": "ch-levo", "type": "choice", "text": "Greste naravnost in potem {{0}}.", "answer": "levo", "distractor": "desno", "translation": "Sie gehen geradeaus und dann links." },
+    { "id": "ch-ni-za-kaj", "type": "choice", "text": "Hvala! – Ni za {{0}}.", "answer": "kaj", "distractor": "kdo", "translation": "Danke! – Keine Ursache." },
+
+    { "id": "f-kje-je", "type": "flashcard", "vocabId": "v-kje-je" },
+    { "id": "f-greste-naravnost", "type": "flashcard", "vocabId": "v-greste-naravnost" },
+    { "id": "f-nisem-od-tukaj", "type": "flashcard", "vocabId": "v-nisem-od-tukaj" },
+    { "id": "f-najlepsa-hvala", "type": "flashcard", "vocabId": "v-najlepsa-hvala" },
+    { "id": "f-ni-za-kaj", "type": "flashcard", "vocabId": "v-ni-za-kaj" },
+    { "id": "f-naprej-nazaj", "type": "flashcard", "vocabId": "v-naprej-nazaj" },
+    { "id": "f-naravnost", "type": "flashcard", "vocabId": "v-naravnost" },
+    { "id": "f-levo-desno", "type": "flashcard", "vocabId": "v-levo-desno" },
+    { "id": "f-blizu-dalec", "type": "flashcard", "vocabId": "v-blizu-dalec" },
+    { "id": "f-tukaj-tam", "type": "flashcard", "vocabId": "v-tukaj-tam" },
+    { "id": "f-ulica", "type": "flashcard", "vocabId": "v-ulica" },
+    { "id": "f-krizisce", "type": "flashcard", "vocabId": "v-krizisce" },
+    { "id": "f-zelezniska-postaja", "type": "flashcard", "vocabId": "v-zelezniska-postaja" },
+    { "id": "f-posta", "type": "flashcard", "vocabId": "v-posta" },
+    { "id": "f-banka", "type": "flashcard", "vocabId": "v-banka" },
+    { "id": "f-parkirisce", "type": "flashcard", "vocabId": "v-parkirisce" },
+    { "id": "f-parkirati", "type": "flashcard", "vocabId": "v-parkirati" },
+
+    {
+      "id": "d-pot",
+      "type": "dialog",
+      "title": "Nach dem Weg fragen",
+      "speakers": ["Turistka", "Gospod"],
+      "lines": [
+        { "speaker": "Turistka", "sl": "Oprostite, kje je železniška postaja?", "de": "Entschuldigung, wo ist der Bahnhof?" },
+        { "speaker": "Gospod", "sl": "Ni daleč. Greste {{0}} do semaforja.", "answer": "naravnost", "distractor": "nazaj", "de": "Es ist nicht weit. Sie gehen geradeaus bis zur Ampel." },
+        { "speaker": "Turistka", "sl": "In potem?", "de": "Und dann?" },
+        { "speaker": "Gospod", "sl": "Pri semaforju {{0}}. Postaja je tam.", "answer": "levo", "distractor": "levi", "de": "An der Ampel links. Der Bahnhof ist dort." },
+        { "speaker": "Turistka", "sl": "A je tukaj blizu tudi kakšen bankomat?", "de": "Gibt es hier in der Nähe auch einen Geldautomaten?" },
+        { "speaker": "Gospod", "sl": "Ja, bankomat je {{0}} postaje.", "answer": "blizu", "distractor": "daleč", "de": "Ja, der Geldautomat ist in der Nähe des Bahnhofs." },
+        { "speaker": "Turistka", "sl": "Najlepša hvala!", "de": "Vielen herzlichen Dank!" },
+        { "speaker": "Gospod", "sl": "Ni za {{0}}. Nasvidenje!", "answer": "kaj", "distractor": "kdo", "de": "Keine Ursache. Auf Wiedersehen!" }
+      ]
+    }
+  ]
+}

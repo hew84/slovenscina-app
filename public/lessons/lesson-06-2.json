@@ -1,0 +1,73 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-06-2",
+  "title": "Moja ulica (2/3) – Orte & Schilder",
+  "level": "A1",
+  "description": "Geschäfte, Lokale und Einrichtungen, Schilder verstehen, erzählen, wo man wohnt.",
+  "vocabulary": [
+    { "id": "v-avtobusna-postaja", "sl": "avtobusna postaja", "de": "Bushaltestelle" },
+    { "id": "v-bencinska-crpalka", "sl": "bencinska črpalka", "de": "Tankstelle" },
+    { "id": "v-servis", "sl": "servis", "de": "Autowerkstatt" },
+    { "id": "v-policija", "sl": "policija, gasilci", "de": "Polizei, Feuerwehr" },
+    { "id": "v-lekarna", "sl": "lekarna", "de": "Apotheke" },
+    { "id": "v-kino", "sl": "kino, muzej", "de": "Kino, Museum" },
+    { "id": "v-igrisce", "sl": "igrišče", "de": "Spielplatz" },
+    { "id": "v-sola", "sl": "šola", "de": "Schule" },
+    { "id": "v-stranisce", "sl": "WC, stranišče", "de": "WC, Toilette" },
+    { "id": "v-gostilna", "sl": "gostilna", "de": "Gasthaus" },
+    { "id": "v-slascicarna", "sl": "slaščičarna", "de": "Konditorei" },
+    { "id": "v-kavarna", "sl": "kavarna", "de": "Café" },
+    { "id": "v-trgovina", "sl": "trgovina, blagajna", "de": "Geschäft, Kasse" },
+    { "id": "v-nakupovalno-sredisce", "sl": "nakupovalno središče", "de": "Einkaufszentrum" },
+    { "id": "v-akcija", "sl": "akcija, razprodaja", "de": "Sonderangebot, Ausverkauf" },
+    { "id": "v-odprto", "sl": "odprto, zaprto", "de": "geöffnet, geschlossen" },
+    { "id": "v-vhod", "sl": "vhod, izhod", "de": "Eingang, Ausgang" },
+    { "id": "v-rini", "sl": "rini, vleci", "de": "drücken, ziehen", "note": "Steht an Türen." },
+    { "id": "v-studentski-dom", "sl": "študentski dom", "de": "Studentenwohnheim" },
+    { "id": "v-ziveti", "sl": "živeti, živim", "de": "leben, wohnen, ich wohne" }
+  ],
+  "exercises": [
+    { "id": "ch-zaprta", "type": "choice", "text": "Pošta je danes {{0}}.", "answer": "zaprta", "distractor": "zaprto", "translation": "Die Post ist heute geschlossen." },
+    { "id": "ch-avtobusa", "type": "choice", "text": "Tam sta dva {{0}}.", "answer": "avtobusa", "distractor": "avtobusi", "translation": "Dort sind zwei Busse." },
+    { "id": "ch-lepa", "type": "choice", "text": "To je {{0}} hiša.", "answer": "lepa", "distractor": "lep", "translation": "Das ist ein schönes Haus." },
+
+    { "id": "f-avtobusna-postaja", "type": "flashcard", "vocabId": "v-avtobusna-postaja" },
+    { "id": "f-bencinska-crpalka", "type": "flashcard", "vocabId": "v-bencinska-crpalka" },
+    { "id": "f-servis", "type": "flashcard", "vocabId": "v-servis" },
+    { "id": "f-policija", "type": "flashcard", "vocabId": "v-policija" },
+    { "id": "f-lekarna", "type": "flashcard", "vocabId": "v-lekarna" },
+    { "id": "f-kino", "type": "flashcard", "vocabId": "v-kino" },
+    { "id": "f-igrisce", "type": "flashcard", "vocabId": "v-igrisce" },
+    { "id": "f-sola", "type": "flashcard", "vocabId": "v-sola" },
+    { "id": "f-stranisce", "type": "flashcard", "vocabId": "v-stranisce" },
+    { "id": "f-gostilna", "type": "flashcard", "vocabId": "v-gostilna" },
+    { "id": "f-slascicarna", "type": "flashcard", "vocabId": "v-slascicarna" },
+    { "id": "f-kavarna", "type": "flashcard", "vocabId": "v-kavarna" },
+    { "id": "f-trgovina", "type": "flashcard", "vocabId": "v-trgovina" },
+    { "id": "f-nakupovalno-sredisce", "type": "flashcard", "vocabId": "v-nakupovalno-sredisce" },
+    { "id": "f-akcija", "type": "flashcard", "vocabId": "v-akcija" },
+    { "id": "f-odprto", "type": "flashcard", "vocabId": "v-odprto" },
+    { "id": "f-vhod", "type": "flashcard", "vocabId": "v-vhod" },
+    { "id": "f-rini", "type": "flashcard", "vocabId": "v-rini" },
+    { "id": "f-studentski-dom", "type": "flashcard", "vocabId": "v-studentski-dom" },
+    { "id": "f-ziveti", "type": "flashcard", "vocabId": "v-ziveti" },
+
+    {
+      "id": "d-moja-ulica",
+      "type": "dialog",
+      "title": "Wo wohnst du?",
+      "speakers": ["Maja", "Peter"],
+      "lines": [
+        { "speaker": "Maja", "sl": "Kje živiš, Peter?", "de": "Wo wohnst du, Peter?" },
+        { "speaker": "Peter", "sl": "Živim v centru. Moja ulica je zelo {{0}}.", "answer": "lepa", "distractor": "lep", "de": "Ich wohne im Zentrum. Meine Straße ist sehr schön." },
+        { "speaker": "Maja", "sl": "Kaj imaš blizu?", "de": "Was hast du in der Nähe?" },
+        { "speaker": "Peter", "sl": "Blizu {{0}} trgovina in kavarna.", "answer": "sta", "distractor": "so", "de": "In der Nähe sind ein Geschäft und ein Café." },
+        { "speaker": "Maja", "sl": "In avtobusna postaja?", "de": "Und die Bushaltestelle?" },
+        { "speaker": "Peter", "sl": "Ta je žal {{0}}. Ampak parkirišče je blizu.", "answer": "daleč", "distractor": "blizu", "de": "Die ist leider weit weg. Aber der Parkplatz ist in der Nähe." },
+        { "speaker": "Maja", "sl": "Jaz pa živim v študentskem domu.", "de": "Ich wohne im Studentenwohnheim." },
+        { "speaker": "Peter", "sl": "A res? Je tam {{0}}?", "answer": "lepo", "distractor": "lepa", "de": "Wirklich? Ist es dort schön?" },
+        { "speaker": "Maja", "sl": "Ja, in sostanovalke so zelo simpatične.", "de": "Ja, und die Mitbewohnerinnen sind sehr nett." }
+      ]
+    }
+  ]
+}

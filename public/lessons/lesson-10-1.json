@@ -1,0 +1,73 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-10-1",
+  "title": "Kariera ali …? (1/2) – Telefon & Arbeitsplatz",
+  "level": "A1",
+  "description": "Telefonieren im Büro und Orte angeben – mit Lokativ (v službi, na morju, pri zdravniku).",
+  "vocabulary": [
+    { "id": "v-prosim-halo", "sl": "Prosim? – Halo?", "de": "Ja, bitte? – Hallo?" },
+    { "id": "v-pri-telefonu", "sl": "Petra Kos pri telefonu.", "de": "Petra Kos am Apparat." },
+    { "id": "v-tukaj", "sl": "Dober dan, Novak tukaj.", "de": "Guten Tag, hier Novak." },
+    { "id": "v-lahko-dobim", "sl": "A lahko dobim gospoda Novaka?", "de": "Kann ich Herrn Novak sprechen?", "note": "Frau: A lahko dobim gospo Novak?" },
+    { "id": "v-samo-trenutek", "sl": "Samo trenutek, prosim.", "de": "Einen Moment, bitte." },
+    { "id": "v-lahko-sporocim", "sl": "A lahko kaj sporočim?", "de": "Kann ich etwas ausrichten?" },
+    { "id": "v-poklicem-pozneje", "sl": "Pokličem pozneje.", "de": "Ich rufe später an." },
+    { "id": "v-se-slisiva", "sl": "Se slišiva naslednji teden.", "de": "Wir hören uns nächste Woche." },
+    { "id": "v-ni-dosegljiva", "sl": "Številka trenutno ni dosegljiva.", "de": "Die Nummer ist zurzeit nicht erreichbar." },
+    { "id": "v-direktorjeva-pisarna", "sl": "direktorjeva pisarna", "de": "Büro des Direktors" },
+    { "id": "v-cakalnica", "sl": "čakalnica, recepcija", "de": "Wartezimmer, Empfang" },
+    { "id": "v-fotokopirnica", "sl": "fotokopirnica, računalniški servis", "de": "Kopierraum, IT-Service" },
+    { "id": "v-knjigarna", "sl": "knjigarna, knjižnica", "de": "Buchhandlung, Bibliothek" },
+    { "id": "v-institut", "sl": "inštitut, bolnišnica", "de": "Institut, Krankenhaus" },
+    { "id": "v-lok-v", "sl": "v službi, v šoli, v parku", "de": "bei der Arbeit, in der Schule, im Park" },
+    { "id": "v-lok-na", "sl": "na morju, na kosilu, na zabavi", "de": "am Meer, beim Mittagessen, auf der Party" },
+    { "id": "v-lok-pri", "sl": "pri zdravniku, pri prijateljici", "de": "beim Arzt, bei der Freundin" },
+    { "id": "v-lok-pridevnik", "sl": "v majhni trgovini, v velikem podjetju", "de": "in einem kleinen Laden, in einer großen Firma" },
+    { "id": "v-lok-kraji", "sl": "v Sloveniji, na Bledu", "de": "in Slowenien, in Bled" }
+  ],
+  "exercises": [
+    { "id": "ch-dobim", "type": "choice", "text": "A lahko {{0}} gospo Kos, prosim?", "answer": "dobim", "distractor": "dobite", "translation": "Kann ich bitte Frau Kos sprechen?" },
+    { "id": "ch-trenutek", "type": "choice", "text": "Samo {{0}}, prosim.", "answer": "trenutek", "distractor": "trenutka", "translation": "Einen Moment, bitte." },
+    { "id": "ch-podjetju", "type": "choice", "text": "Delam v velikem {{0}}.", "answer": "podjetju", "distractor": "podjetje", "translation": "Ich arbeite in einer großen Firma." },
+    { "id": "ch-trgovini", "type": "choice", "text": "Moja sestra dela v majhni {{0}}.", "answer": "trgovini", "distractor": "trgovina", "translation": "Meine Schwester arbeitet in einem kleinen Laden." },
+    { "id": "ch-zdravniku", "type": "choice", "text": "Jan je danes pri {{0}}.", "answer": "zdravniku", "distractor": "zdravnik", "translation": "Jan ist heute beim Arzt." },
+    { "id": "ch-morju", "type": "choice", "text": "Poleti smo na {{0}}.", "answer": "morju", "distractor": "morje", "translation": "Im Sommer sind wir am Meer." },
+    { "id": "ch-sloveniji", "type": "choice", "text": "Živim v {{0}}.", "answer": "Sloveniji", "distractor": "Slovenija", "translation": "Ich wohne in Slowenien." },
+
+    { "id": "f-prosim-halo", "type": "flashcard", "vocabId": "v-prosim-halo" },
+    { "id": "f-pri-telefonu", "type": "flashcard", "vocabId": "v-pri-telefonu" },
+    { "id": "f-tukaj", "type": "flashcard", "vocabId": "v-tukaj" },
+    { "id": "f-lahko-dobim", "type": "flashcard", "vocabId": "v-lahko-dobim" },
+    { "id": "f-samo-trenutek", "type": "flashcard", "vocabId": "v-samo-trenutek" },
+    { "id": "f-lahko-sporocim", "type": "flashcard", "vocabId": "v-lahko-sporocim" },
+    { "id": "f-poklicem-pozneje", "type": "flashcard", "vocabId": "v-poklicem-pozneje" },
+    { "id": "f-se-slisiva", "type": "flashcard", "vocabId": "v-se-slisiva" },
+    { "id": "f-ni-dosegljiva", "type": "flashcard", "vocabId": "v-ni-dosegljiva" },
+    { "id": "f-direktorjeva-pisarna", "type": "flashcard", "vocabId": "v-direktorjeva-pisarna" },
+    { "id": "f-cakalnica", "type": "flashcard", "vocabId": "v-cakalnica" },
+    { "id": "f-fotokopirnica", "type": "flashcard", "vocabId": "v-fotokopirnica" },
+    { "id": "f-knjigarna", "type": "flashcard", "vocabId": "v-knjigarna" },
+    { "id": "f-institut", "type": "flashcard", "vocabId": "v-institut" },
+    { "id": "f-lok-v", "type": "flashcard", "vocabId": "v-lok-v" },
+    { "id": "f-lok-na", "type": "flashcard", "vocabId": "v-lok-na" },
+    { "id": "f-lok-pri", "type": "flashcard", "vocabId": "v-lok-pri" },
+    { "id": "f-lok-pridevnik", "type": "flashcard", "vocabId": "v-lok-pridevnik" },
+    { "id": "f-lok-kraji", "type": "flashcard", "vocabId": "v-lok-kraji" },
+
+    {
+      "id": "d-telefon",
+      "type": "dialog",
+      "title": "Ein Anruf in der Agentur",
+      "speakers": ["Tajnica", "Gospod Rozman"],
+      "lines": [
+        { "speaker": "Tajnica", "sl": "Agencija Sonce, prosim?", "de": "Agentur Sonce, bitte?" },
+        { "speaker": "Gospod Rozman", "sl": "Dober dan, Rozman tukaj. A lahko {{0}} gospo Novak?", "answer": "dobim", "distractor": "dobite", "de": "Guten Tag, hier Rozman. Kann ich Frau Novak sprechen?" },
+        { "speaker": "Tajnica", "sl": "Žal je danes na službenem {{0}}.", "answer": "potovanju", "distractor": "potovanje", "de": "Leider ist sie heute auf Geschäftsreise." },
+        { "speaker": "Gospod Rozman", "sl": "A tako. Kdaj bo spet v pisarni?", "de": "Ach so. Wann ist sie wieder im Büro?" },
+        { "speaker": "Tajnica", "sl": "V četrtek. A lahko kaj sporočim?", "de": "Am Donnerstag. Kann ich etwas ausrichten?" },
+        { "speaker": "Gospod Rozman", "sl": "Ne, hvala. {{0}} v četrtek.", "answer": "Pokličem", "distractor": "Pokliče", "de": "Nein, danke. Ich rufe am Donnerstag an." },
+        { "speaker": "Tajnica", "sl": "V redu. Nasvidenje.", "de": "In Ordnung. Auf Wiedersehen." }
+      ]
+    }
+  ]
+}

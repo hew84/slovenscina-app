@@ -1,0 +1,69 @@
+{
+  "$schema": "../../schema/lesson.schema.json",
+  "id": "lesson-07-3",
+  "title": "Mmm … kava! (3/3) – Einkaufen, Geschmack & Farben",
+  "level": "A1",
+  "description": "Lebensmittel einkaufen, Preise (evro, evra, evrov), Geschmack und Farben.",
+  "vocabulary": [
+    { "id": "v-evro", "sl": "en evro, dva evra, tri evre, pet evrov", "de": "ein Euro, zwei Euro, drei Euro, fünf Euro", "note": "Ab fünf: evrov, centov." },
+    { "id": "v-drobiz", "sl": "Imate drobiž?", "de": "Haben Sie Kleingeld?" },
+    { "id": "v-kruh", "sl": "kruh, sir, salama", "de": "Brot, Käse, Salami" },
+    { "id": "v-jajce", "sl": "jajce, piškoti", "de": "Ei, Kekse" },
+    { "id": "v-sadje", "sl": "sadje: pomaranča, jabolko, banana", "de": "Obst: Orange, Apfel, Banane" },
+    { "id": "v-zelenjava", "sl": "zelenjava, krompir", "de": "Gemüse, Kartoffel" },
+    { "id": "v-kupiti", "sl": "kupiti, kupim", "de": "kaufen, ich kaufe" },
+    { "id": "v-placati", "sl": "plačati, plačam", "de": "bezahlen, ich bezahle" },
+    { "id": "v-potrebovati", "sl": "potrebovati, potrebujem", "de": "brauchen, ich brauche" },
+    { "id": "v-kuhati", "sl": "kuhati, kuham", "de": "kochen, ich koche" },
+    { "id": "v-mrzel", "sl": "mrzel, hladen", "de": "kalt, kühl" },
+    { "id": "v-topel", "sl": "topel, vroč", "de": "warm, heiß" },
+    { "id": "v-sladek", "sl": "sladek, kisel", "de": "süß, sauer" },
+    { "id": "v-grenek", "sl": "grenek, slan", "de": "bitter, salzig" },
+    { "id": "v-svez", "sl": "svež, star", "de": "frisch, alt" },
+    { "id": "v-barve-1", "sl": "bel, črn, zelen", "de": "weiß, schwarz, grün" },
+    { "id": "v-barve-2", "sl": "rumen, rdeč, moder", "de": "gelb, rot, blau" },
+    { "id": "v-barve-3", "sl": "oranžen, rjav", "de": "orange, braun" }
+  ],
+  "exercises": [
+    { "id": "ch-stane", "type": "choice", "text": "Koliko {{0}} sendvič?", "answer": "stane", "distractor": "stanejo", "translation": "Wie viel kostet das Sandwich?" },
+    { "id": "ch-evra", "type": "choice", "text": "Sendvič stane dva {{0}}.", "answer": "evra", "distractor": "evrov", "translation": "Das Sandwich kostet zwei Euro." },
+    { "id": "ch-centov", "type": "choice", "text": "Čaj stane en evro in trideset {{0}}.", "answer": "centov", "distractor": "centa", "translation": "Der Tee kostet einen Euro dreißig." },
+    { "id": "ch-grenka", "type": "choice", "text": "Kava je zelo {{0}}.", "answer": "grenka", "distractor": "grenek", "translation": "Der Kaffee ist sehr bitter." },
+
+    { "id": "f-evro", "type": "flashcard", "vocabId": "v-evro" },
+    { "id": "f-drobiz", "type": "flashcard", "vocabId": "v-drobiz" },
+    { "id": "f-kruh", "type": "flashcard", "vocabId": "v-kruh" },
+    { "id": "f-jajce", "type": "flashcard", "vocabId": "v-jajce" },
+    { "id": "f-sadje", "type": "flashcard", "vocabId": "v-sadje" },
+    { "id": "f-zelenjava", "type": "flashcard", "vocabId": "v-zelenjava" },
+    { "id": "f-kupiti", "type": "flashcard", "vocabId": "v-kupiti" },
+    { "id": "f-placati", "type": "flashcard", "vocabId": "v-placati" },
+    { "id": "f-potrebovati", "type": "flashcard", "vocabId": "v-potrebovati" },
+    { "id": "f-kuhati", "type": "flashcard", "vocabId": "v-kuhati" },
+    { "id": "f-mrzel", "type": "flashcard", "vocabId": "v-mrzel" },
+    { "id": "f-topel", "type": "flashcard", "vocabId": "v-topel" },
+    { "id": "f-sladek", "type": "flashcard", "vocabId": "v-sladek" },
+    { "id": "f-grenek", "type": "flashcard", "vocabId": "v-grenek" },
+    { "id": "f-svez", "type": "flashcard", "vocabId": "v-svez" },
+    { "id": "f-barve-1", "type": "flashcard", "vocabId": "v-barve-1" },
+    { "id": "f-barve-2", "type": "flashcard", "vocabId": "v-barve-2" },
+    { "id": "f-barve-3", "type": "flashcard", "vocabId": "v-barve-3" },
+
+    {
+      "id": "d-trgovina",
+      "type": "dialog",
+      "title": "Einkaufen",
+      "speakers": ["Ana", "Prodajalka"],
+      "lines": [
+        { "speaker": "Ana", "sl": "Dober dan. Koliko stane ta sir?", "de": "Guten Tag. Wie viel kostet dieser Käse?" },
+        { "speaker": "Prodajalka", "sl": "Štiri {{0}} dvajset.", "answer": "evre", "distractor": "evrov", "de": "Vier Euro zwanzig." },
+        { "speaker": "Ana", "sl": "Dobro. Potrebujem še kruh in {{0}}.", "answer": "salamo", "distractor": "salama", "de": "Gut. Ich brauche noch Brot und Salami." },
+        { "speaker": "Prodajalka", "sl": "Izvolite. Še kaj?", "de": "Bitte schön. Sonst noch etwas?" },
+        { "speaker": "Ana", "sl": "Ne, hvala. Koliko stane vse skupaj?", "de": "Nein, danke. Was kostet alles zusammen?" },
+        { "speaker": "Prodajalka", "sl": "Devet evrov petdeset. Imate drobiž?", "de": "Neun Euro fünfzig. Haben Sie Kleingeld?" },
+        { "speaker": "Ana", "sl": "Žal ne. Lahko {{0}} s kartico?", "answer": "plačam", "distractor": "plačate", "de": "Leider nicht. Kann ich mit Karte bezahlen?" },
+        { "speaker": "Prodajalka", "sl": "Seveda.", "de": "Natürlich." }
+      ]
+    }
+  ]
+}
