@@ -2,7 +2,7 @@ import { HttpClient } from '@angular/common/http';
 import { Injectable, inject } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
 import { parseLesson } from './lesson-validation';
-import { Lesson, LessonSummary } from './models';
+import { Lesson, LessonGroup } from './models';
 
 const LESSON_ID = /^[a-z0-9-]+$/;
 
@@ -10,8 +10,8 @@ const LESSON_ID = /^[a-z0-9-]+$/;
 export class LessonService {
   private readonly http = inject(HttpClient);
 
-  list(): Promise<LessonSummary[]> {
-    return firstValueFrom(this.http.get<LessonSummary[]>('lessons/index.json'));
+  groups(): Promise<LessonGroup[]> {
+    return firstValueFrom(this.http.get<LessonGroup[]>('lessons/index.json'));
   }
 
   async load(id: string): Promise<Lesson> {

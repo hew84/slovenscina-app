@@ -82,3 +82,11 @@ export interface LessonSummary {
   level: string;
   description?: string;
 }
+
+/** A set of lessons shown together, e.g. all lessons for one textbook. */
+export interface LessonGroup {
+  id: string;
+  title: string;
+  description?: string;
+  lessons: LessonSummary[];
+}

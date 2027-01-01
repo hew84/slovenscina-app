@@ -2,9 +2,9 @@ import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
 import { LessonService } from '../lesson.service';
 import { ProgressService } from '../progress.service';
-import { Home } from './home';
+import { GroupPage } from './group-page';
 
-describe('Home', () => {
+describe('GroupPage', () => {
   beforeEach(() => {
     localStorage.clear();
     TestBed.configureTestingModule({
@@ -13,10 +13,16 @@ describe('Home', () => {
         {
           provide: LessonService,
           useValue: {
-            list: () =>
+            groups: () =>
               Promise.resolve([
-                { id: 'lesson-01', title: 'Eins', level: 'A1' },
-                { id: 'lesson-02', title: 'Zwei', level: 'A1' },
+                {
+                  id: 'buch',
+                  title: 'Buch',
+                  lessons: [
+                    { id: 'lesson-01', title: 'Eins', level: 'A1' },
+                    { id: 'lesson-02', title: 'Zwei', level: 'A1' },
+                  ],
+                },
               ]),
           },
         },
@@ -25,7 +31,8 @@ describe('Home', () => {
   });
 
   async function render() {
-    const fixture = TestBed.createComponent(Home);
+    const fixture = TestBed.createComponent(GroupPage);
+    fixture.componentRef.setInput('id', 'buch');
     await fixture.whenStable();
     const element = fixture.nativeElement as HTMLElement;
     const cards = () => [...element.querySelectorAll('mat-card')];

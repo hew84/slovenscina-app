@@ -1,74 +1,88 @@
 [
   {
-    "id": "lesson-01",
-    "title": "Dober dan! – Kennenlernen",
-    "level": "A1",
-    "description": "Begrüßen, sich vorstellen, Herkunft, Länder und Nationalitäten, Berufe und persönliche Daten – mit „biti“ und „ti“/„vi“."
+    "id": "slovenska-beseda-1a",
+    "title": "Slovenska beseda v živo 1a (Eigene Übungen)",
+    "description": "Eigene Übungen zu den Kapiteln 1 bis 9. Kein offizielles Begleitmaterial zum Lehrbuch.",
+    "lessons": [
+      {
+        "id": "lesson-01",
+        "title": "Dober dan! – Kennenlernen",
+        "level": "A1",
+        "description": "Begrüßen, sich vorstellen, Herkunft, Länder und Nationalitäten, Berufe und persönliche Daten – mit „biti“ und „ti“/„vi“."
+      },
+      {
+        "id": "lesson-05",
+        "title": "Razumem, ne razumem – Im Sprachkurs",
+        "level": "A1",
+        "description": "Nachfragen, wenn man nicht versteht, Dinge im Klassenzimmer, Zahlen und Alter, Verben im Präsens."
+      },
+      {
+        "id": "lesson-06",
+        "title": "Moja ulica – In der Stadt",
+        "level": "A1",
+        "description": "Orte in der Stadt, Schilder, nach dem Weg fragen, Besuch, Adjektive sowie Ein-, Zwei- und Mehrzahl."
+      },
+      {
+        "id": "lesson-07",
+        "title": "Mmm … kava! – Essen & Trinken",
+        "level": "A1",
+        "description": "Im Café bestellen, einladen und bezahlen, einkaufen, Mahlzeiten, Geschmack und Farben – mit Akkusativ (kavo) und Preisen."
+      },
+      {
+        "id": "lesson-08",
+        "title": "Danes je moj dan – Tagesablauf",
+        "level": "A1",
+        "description": "Wochentage, Uhrzeit, Tagesablauf, wie oft, Wetter und Kleidung – mit Akkusativ und „v/na“ + Akkusativ."
+      },
+      {
+        "id": "lesson-09",
+        "title": "Družinski album – Familie & Feste",
+        "level": "A1",
+        "description": "Familie, Feste und Glückwünsche, Aussehen und Körper – mit Akkusativ (dobrega prijatelja), Pronomen (ga, jo) und Possessiva."
+      },
+      {
+        "id": "lesson-10",
+        "title": "Kariera ali …? – Beruf & Vergangenheit",
+        "level": "A1",
+        "description": "Telefonieren im Büro, über Arbeit und Ausbildung sprechen – mit Vergangenheit (delal/delala sem) und Lokativ (v službi, na morju, pri zdravniku)."
+      },
+      {
+        "id": "lesson-11",
+        "title": "Tukaj sem doma – Wohnen",
+        "level": "A1",
+        "description": "Wohnung und Zimmer, Möbel und Geräte, Wohnungsanzeigen, Probleme in der Wohnung – mit Genitiv (nimam avta, brez interneta, iz Novega mesta)."
+      },
+      {
+        "id": "lesson-12",
+        "title": "V prostem času – Freizeit & Pläne",
+        "level": "A1",
+        "description": "Sport, Jahreszeiten, Hobbys, Uhrzeit (pol, čez, do), Datum und Verabredungen – mit Futur (bom delal/delala)."
+      }
+    ]
   },
   {
-    "id": "lesson-05",
-    "title": "Razumem, ne razumem – Im Sprachkurs",
-    "level": "A1",
-    "description": "Nachfragen, wenn man nicht versteht, Dinge im Klassenzimmer, Zahlen und Alter, Verben im Präsens."
-  },
-  {
-    "id": "lesson-06",
-    "title": "Moja ulica – In der Stadt",
-    "level": "A1",
-    "description": "Orte in der Stadt, Schilder, nach dem Weg fragen, Besuch, Adjektive sowie Ein-, Zwei- und Mehrzahl."
-  },
-  {
-    "id": "lesson-07",
-    "title": "Mmm … kava! – Essen & Trinken",
-    "level": "A1",
-    "description": "Im Café bestellen, einladen und bezahlen, einkaufen, Mahlzeiten, Geschmack und Farben – mit Akkusativ (kavo) und Preisen."
-  },
-  {
-    "id": "lesson-08",
-    "title": "Danes je moj dan – Tagesablauf",
-    "level": "A1",
-    "description": "Wochentage, Uhrzeit, Tagesablauf, wie oft, Wetter und Kleidung – mit Akkusativ und „v/na“ + Akkusativ."
-  },
-  {
-    "id": "lesson-09",
-    "title": "Družinski album – Familie & Feste",
-    "level": "A1",
-    "description": "Familie, Feste und Glückwünsche, Aussehen und Körper – mit Akkusativ (dobrega prijatelja), Pronomen (ga, jo) und Possessiva."
-  },
-  {
-    "id": "lesson-10",
-    "title": "Kariera ali …? – Beruf & Vergangenheit",
-    "level": "A1",
-    "description": "Telefonieren im Büro, über Arbeit und Ausbildung sprechen – mit Vergangenheit (delal/delala sem) und Lokativ (v službi, na morju, pri zdravniku)."
-  },
-  {
-    "id": "lesson-11",
-    "title": "Tukaj sem doma – Wohnen",
-    "level": "A1",
-    "description": "Wohnung und Zimmer, Möbel und Geräte, Wohnungsanzeigen, Probleme in der Wohnung – mit Genitiv (nimam avta, brez interneta, iz Novega mesta)."
-  },
-  {
-    "id": "lesson-12",
-    "title": "V prostem času – Freizeit & Pläne",
-    "level": "A1",
-    "description": "Sport, Jahreszeiten, Hobbys, Uhrzeit (pol, čez, do), Datum und Verabredungen – mit Futur (bom delal/delala)."
-  },
-  {
-    "id": "lesson-02",
-    "title": "Übungen Arbeit & Beruf",
-    "level": "A1",
-    "description": "Unterhaltungen im Arbeitsalltag"
-  },
-  {
-    "id": "lesson-03",
-    "title": "Vokabeln Arbeit & Beruf",
-    "level": "A1",
-    "description": "Vokabeln zu Berufen, Arbeitsplatz, Zeitangaben und Fragen zum Beruf."
-  },
-  {
-    "id": "lesson-04",
-    "title": "Im Büro",
-    "level": "A1",
-    "description": "Telefonieren, Termine vereinbaren, Krankmeldung und Urlaub, Kollegen um Hilfe bitten – mit „ti“ und „vi“."
+    "id": "arbeit-beruf",
+    "title": "Arbeit & Beruf",
+    "description": "Vokabeln, Übungen und Gespräche rund um Job und Büro.",
+    "lessons": [
+      {
+        "id": "lesson-02",
+        "title": "Übungen Arbeit & Beruf",
+        "level": "A1",
+        "description": "Unterhaltungen im Arbeitsalltag"
+      },
+      {
+        "id": "lesson-03",
+        "title": "Vokabeln Arbeit & Beruf",
+        "level": "A1",
+        "description": "Vokabeln zu Berufen, Arbeitsplatz, Zeitangaben und Fragen zum Beruf."
+      },
+      {
+        "id": "lesson-04",
+        "title": "Im Büro",
+        "level": "A1",
+        "description": "Telefonieren, Termine vereinbaren, Krankmeldung und Urlaub, Kollegen um Hilfe bitten – mit „ti“ und „vi“."
+      }
+    ]
   }
 ]

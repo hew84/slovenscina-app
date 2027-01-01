@@ -25,13 +25,35 @@ Dann `http://localhost:8080` in Chrome öffnen, ca. 30 Sekunden warten (der Serv
 
 Lektionen liegen in `public/lessons/`:
 
-- `index.json`: Liste aller Lektionen für die Übersicht (`id`, `title`, `level`, `description`)
+- `index.json`: die Gruppen und ihre Lektionen, in der Reihenfolge der Anzeige
 - `<id>.json`: die Lektion selbst, z. B. `lesson-01.json`
 
-Neue Lektion: Datei anlegen und in `index.json` eintragen. Die `id` muss dem Dateinamen entsprechen (nur `a-z`, `0-9`, `-`).
+Neue Lektion: Datei anlegen und in `index.json` bei genau einer Gruppe unter `lessons` eintragen (`id`, `title`, `level`, `description`). Die `id` muss dem Dateinamen entsprechen (nur `a-z`, `0-9`, `-`).
+
+### Gruppen
+
+Gruppen bilden die Ebene über den Lektionen, z. B. ein Lehrbuch. Eine neue Gruppe ist ein weiterer Eintrag in `index.json`, Code ist dafür nicht nötig:
+
+```json
+[
+  {
+    "id": "mein-buch",
+    "title": "Mein Buch",
+    "description": "Optional, erscheint in der Gruppenauswahl.",
+    "lessons": [
+      { "id": "lesson-01", "title": "Dober dan!", "level": "A1", "description": "…" }
+    ]
+  }
+]
+```
+
+Die App merkt sich die zuletzt geöffnete Gruppe im Gerät und startet dort. Die `id` einer Gruppe steht in der Adresse (`/group/mein-buch`) und sollte sich deshalb nicht mehr ändern.
+
+### Format einer Lektion
+
 `schema/lesson.schema.json` liefert in VS Code Autovervollständigung und Fehlermeldungen. Zusätzlich prüft die App jede Lektion beim Laden und zeigt Fehler im Klartext an.
 
-`npm test` prüft alle Dateien in `public/lessons/`: jede Lektion muss gültig sein, in `index.json` stehen und dort denselben Titel, dasselbe Niveau und dieselbe Beschreibung haben. Weil die Tests vor jedem Deployment laufen, geht eine fehlerhafte Lektion nicht online.
+`npm test` prüft alle Dateien in `public/lessons/`: jede Lektion muss gültig sein, in genau einer Gruppe der `index.json` stehen und dort denselben Titel, dasselbe Niveau und dieselbe Beschreibung haben. Gruppen brauchen eine eindeutige `id`, einen Titel und mindestens eine Lektion. Weil die Tests vor jedem Deployment laufen, geht eine fehlerhafte Lektion nicht online.
 
 ```jsonc
 {
@@ -114,5 +136,5 @@ schema/              JSON-Schema für den Editor
 src/app/answer.ts    exakte Antwortprüfung
 src/app/lesson-*.ts  Laden und Validieren der Lektionen
 src/app/exercises/   Flashcard, Cloze, Translate, Choice, Dialog
-src/app/pages/       Übersicht und Lektionsablauf
+src/app/pages/       Gruppenauswahl, Lektionsliste und Lektionsablauf
 ```

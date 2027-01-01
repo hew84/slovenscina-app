@@ -26,7 +26,7 @@ type Phase = 'loading' | 'error' | 'running' | 'done';
   selector: 'app-lesson-page',
   imports: [MatButton, MatCard, MatCardContent, MatCardActions, MatProgressBar, RouterLink, Icon, Flashcard, Cloze, Translate, Choice, Dialog],
   template: `
-    <a matButton routerLink="/" class="back"><app-icon name="back" /> Übersicht</a>
+    <a matButton [routerLink]="overview()" class="back"><app-icon name="back" /> Übersicht</a>
 
     @switch (phase()) {
       @case ('loading') {
@@ -86,7 +86,7 @@ type Phase = 'loading' | 'error' | 'running' | 'done';
               </button>
             }
             <button matButton="tonal" type="button" (click)="restart()">Von vorn</button>
-            <a matButton routerLink="/">Zur Übersicht</a>
+            <a matButton [routerLink]="overview()">Zur Übersicht</a>
           </mat-card-actions>
         </mat-card>
       }
@@ -161,6 +161,8 @@ export class LessonPage {
   private readonly lessons = inject(LessonService);
   private readonly progress = inject(ProgressService);
 
+  /** Link to the group this lesson belongs to; the group selection until (or unless) that is known. */
+  protected readonly overview = signal<string[]>(['/']);
   protected readonly phase = signal<Phase>('loading');
   protected readonly error = signal('');
   protected readonly lesson = signal<Lesson | null>(null);
@@ -177,8 +179,20 @@ export class LessonPage {
   constructor() {
     effect(() => {
       const id = this.id();
-      untracked(() => void this.load(id));
+      untracked(() => {
+        void this.load(id);
+        void this.findOverview(id);
+      });
     });
+  }
+
+  private async findOverview(id: string): Promise<void> {
+    this.overview.set(['/']);
+    const groups = await this.lessons.groups().catch(() => []);
+    const group = groups.find((item) => item.lessons.some((lesson) => lesson.id === id));
+    if (group && this.id() === id) {
+      this.overview.set(['/group', group.id]);
+    }
   }
 
   private async load(id: string): Promise<void> {

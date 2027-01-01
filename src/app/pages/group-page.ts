@@ -1,20 +1,24 @@
-import { Component, inject, signal } from '@angular/core';
+import { Component, effect, inject, input, signal, untracked } from '@angular/core';
 import { MatButton } from '@angular/material/button';
 import { MatCard, MatCardActions, MatCardContent, MatCardHeader, MatCardSubtitle, MatCardTitle } from '@angular/material/card';
-import { RouterLink } from '@angular/router';
+import { Router, RouterLink } from '@angular/router';
+import { LastGroupService } from '../last-group.service';
 import { LessonService } from '../lesson.service';
-import { LessonSummary } from '../models';
+import { LessonGroup } from '../models';
 import { ProgressService } from '../progress.service';
+import { Icon } from '../ui/icon';
 
 @Component({
-  selector: 'app-home',
-  imports: [MatButton, MatCard, MatCardHeader, MatCardTitle, MatCardSubtitle, MatCardContent, MatCardActions, RouterLink],
+  selector: 'app-group-page',
+  imports: [MatButton, MatCard, MatCardHeader, MatCardTitle, MatCardSubtitle, MatCardContent, MatCardActions, RouterLink, Icon],
   template: `
-    <h1>Lektionen</h1>
+    <a matButton routerLink="/" class="back"><app-icon name="back" /> Alle Gruppen</a>
+
     @if (error()) {
       <p class="error" role="alert">{{ error() }}</p>
-    } @else if (lessons(); as lessons) {
-      @for (lesson of lessons; track lesson.id) {
+    } @else if (group(); as group) {
+      <h1>{{ group.title }}</h1>
+      @for (lesson of group.lessons; track lesson.id) {
         <mat-card appearance="outlined">
           <mat-card-header>
             <mat-card-title>{{ lesson.title }}</mat-card-title>
@@ -57,8 +61,11 @@ import { ProgressService } from '../progress.service';
       gap: 1rem;
     }
     h1 {
-      font: var(--mat-sys-headline-large);
-      margin: 0.5rem 0 0;
+      font: var(--mat-sys-headline-medium);
+      margin: 0;
+    }
+    .back {
+      align-self: flex-start;
     }
     mat-card-content p {
       margin: 0.5rem 0 0;
@@ -86,19 +93,50 @@ import { ProgressService } from '../progress.service';
     }
   `,
 })
-export class Home {
+export class GroupPage {
+  /** Bound from the route parameter. */
+  readonly id = input.required<string>();
+
+  private readonly router = inject(Router);
+  private readonly lastGroup = inject(LastGroupService);
   private readonly lessonService = inject(LessonService);
   protected readonly progress = inject(ProgressService);
-  protected readonly lessons = signal<LessonSummary[] | null>(null);
+  protected readonly group = signal<LessonGroup | null>(null);
   protected readonly error = signal<string | null>(null);
   /** Lesson whose reset is waiting for confirmation. */
   protected readonly confirmingReset = signal<string | null>(null);
 
   constructor() {
-    this.lessonService
-      .list()
-      .then((lessons) => this.lessons.set(lessons))
-      .catch(() => this.error.set('Die Lektionen konnten nicht geladen werden. Bist du offline und hast die App noch nie online geöffnet?'));
+    effect(() => {
+      const id = this.id();
+      untracked(() => void this.load(id));
+    });
+  }
+
+  private async load(id: string): Promise<void> {
+    this.group.set(null);
+    this.error.set(null);
+    let groups: LessonGroup[];
+    try {
+      groups = await this.lessonService.groups();
+    } catch {
+      this.error.set('Die Lektionen konnten nicht geladen werden. Bist du offline und hast die App noch nie online geöffnet?');
+      return;
+    }
+    if (this.id() !== id) {
+      return;
+    }
+    const group = groups.find((item) => item.id === id);
+    if (group) {
+      this.lastGroup.remember(id);
+      this.group.set(group);
+      return;
+    }
+    // Unknown or removed group: fall back to the selection, and do not start here again.
+    if (this.lastGroup.get() === id) {
+      this.lastGroup.forget();
+    }
+    await this.router.navigate(['/'], { replaceUrl: true });
   }
 
   protected reset(lessonId: string): void {
