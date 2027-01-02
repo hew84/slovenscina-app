@@ -1,6 +1,6 @@
 import { Injectable, signal } from '@angular/core';
 
-export const PROGRESS_STORAGE_KEY = 'slobuddy.progress.v1';
+export const PROGRESS_STORAGE_KEY = 'slosolec.progress.v1';
 
 export interface LessonProgress {
   attempts: number;

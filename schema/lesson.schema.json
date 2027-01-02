@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "SloBuddy lesson",
+  "title": "SloŠolec lesson",
   "description": "Editor help for lesson files in public/lessons/. The app validates the same rules at load time (src/app/lesson-validation.ts).",
   "type": "object",
   "required": ["id", "title", "level", "vocabulary", "exercises"],

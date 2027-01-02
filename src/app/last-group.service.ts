@@ -1,6 +1,6 @@
 import { Injectable } from '@angular/core';
 
-export const LAST_GROUP_STORAGE_KEY = 'slobuddy.lastGroup.v1';
+export const LAST_GROUP_STORAGE_KEY = 'slosolec.lastGroup.v1';
 
 /** Remembers which lesson group was opened last, so the app can start there. */
 @Injectable({ providedIn: 'root' })

@@ -1,4 +1,4 @@
-# SloBuddy
+# SloŠolec
 
 Slowenisch lernen (Deutsch → Slowenisch, Niveau A1) als installierbare Angular-PWA.
 Übungstypen: Vokabelkarten, Lückentexte, Übersetzung eintippen, Hören und wählen, Dialoge. Der Fortschritt wird lokal im Gerät gespeichert, es gibt kein Backend.

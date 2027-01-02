@@ -12,12 +12,12 @@ const openLastGroupOnStart: CanActivateFn = () => {
 };
 
 export const routes: Routes = [
-  { path: '', component: GroupsPage, canActivate: [openLastGroupOnStart], title: 'SloBuddy' },
-  { path: 'group/:id', component: GroupPage, title: 'Lektionen – SloBuddy' },
+  { path: '', component: GroupsPage, canActivate: [openLastGroupOnStart], title: 'SloŠolec' },
+  { path: 'group/:id', component: GroupPage, title: 'Lektionen – SloŠolec' },
   {
     path: 'lesson/:id',
     loadComponent: () => import('./pages/lesson-page').then((module) => module.LessonPage),
-    title: 'Lektion – SloBuddy',
+    title: 'Lektion – SloŠolec',
   },
   { path: '**', redirectTo: '' },
 ];
